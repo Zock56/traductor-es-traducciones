@@ -1,6 +1,10 @@
 {
  "revisadas": {},
  "ia": {
+  "Auto-detected: %s": "Autodetectado: %s",
+  "Entry:": "Entrada:",
+  "Not implemented: %s": "No implementado: %s",
+  "Tag: %s": "Etiqueta: %s",
   "Weight: %s": "Peso: %s",
   "killer": "killer"
  }

@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Enchantment Library": "Biblioteca de encantamientos",
+  "Enchantment Library at Home": "Biblioteca de encantamientos en casa",
+  "Extracting Level %s": "Extrayendo nivel %s",
+  "Level Capacity: %s": "Capacidad de nivel: %s",
+  "Library of Alexandria": "Biblioteca de alejandría",
+  "Max Level Available: %s": "Nivel máximo disponible: %s",
+  "Next Level Unavailable": "Siguiente nivel no disponible",
+  "Point Cost: %s": "Coste en puntos: %s",
+  "Points Stored: %s/%s": "Puntos almacenados: %s/%s",
+  "Storing %d enchantments.": "Almacenando %d encantamientos.",
+  "The enchantment library is a block that stores enchantments.  Inserting an enchanted book will deposit it.  Left-clicking on a stored enchantment will extract one level of it.  Shift-clicking will extract the max level available.": "La biblioteca de encantamientos es un bloque que almacena encantamientos. Al insertar un libro encantado, este se depositará. Haz clic izquierdo en un encantamiento almacenado para extraer un nivel del mismo. Haz clic con mayúsculas para extraer el nivel máximo disponible."
+ }
+}

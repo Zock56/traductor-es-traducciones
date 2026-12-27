@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Curing Block": "Bloque curativo",
+  "Glowing Block": "Bloque con luminiscencia",
+  "Hole Filler": "Rrellenador de agujeros",
+  "Hole Filler - Choice": "Rellenador de agujeros - Elección",
+  "Hole Filler - Dark": "Rellenador de agujeros - Oscuro",
+  "Hole Filler - Lava": "Rellenador de agujeros - Lava",
+  "Hole Filler - Light": "Rellenador de agujeros - Luz",
+  "Hole Filler - Slice": "Rellenador de agujeros - Corte",
+  "Hole Filler - Smart": "Rellenador de agujeros - Inteligente",
+  "Hole Filler - Water": "Rellenador de agujeros - Agua",
+  "Hole Filler Block (Balanced)": "Bloque rellenador de agujeros (equilibrado)",
+  "Hole Filler Block (Smart)": "Bloque rellenador de agujeros (inteligente)"
+ }
+}

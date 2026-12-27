@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "/back is disabled.": "/back está desactivado.",
+  "/enderchest is disabled. Ender chests still work where they stand.": "/enderchest está desactivado. Los cofres de ender siguen funcionando donde están colocados.",
+  "/home and /sethome are disabled.": "/home y /sethome están desactivados.",
+  "/rtp is disabled.": "/rtp está desactivado.",
+  "/tpa, /tpahere and /tpaccept are disabled.": "/tpa, /tpahere y /tpaccept están desactivados.",
+  "/warp and /setwarp are disabled.": "/warp y /setwarp están desactivados.",
+  "Alone Out There": "Solo ahí fuera",
+  "Bring the Chest": "Trae el cofre",
+  "Longer teleport cooldowns: /rtp 150 s, /back 60 s, /tpa, /home and /warp 30 s.": "Tiempos de espera de teletransporte más largos: /rtp 150 s, /back 60 s, /tpa, /home y /warp 30 s.",
+  "No Going Back": "Sin retorno",
+  "No Wandering": "Sin vagabundeo",
+  "No Warps": "Sin urdimbres",
+  "No Way Home": "Sin camino a casa",
+  "Slow Travel": "Viaje lento"
+ }
+}

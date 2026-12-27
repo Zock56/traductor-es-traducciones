@@ -47,6 +47,7 @@
   "Cooked Angler Fish": "Rape cocinado",
   "Cyan Sculk Transmitter": "Transmisor de sculk cian",
   "Dark Heart Gloomsherd": "Trozos de penumbra de corazón oscuro",
+  "Deep below the bedrock, the darkness awaits": "Muy por debajo de la piedra base, la oscuridad te espera",
   "Deeper and Darker": "Deeper and Darker",
   "Dimension: %s": "Dimensión: %s",
   "Echo Logs": "Registros de eco",
@@ -66,6 +67,7 @@
   "Gray Sculk Transmitter": "Transmisor de sculk gris",
   "Green Sculk Transmitter": "Transmisor de sculk verde",
   "Ice Lily": "Lirio de hielo",
+  "Increases damage against sculk mobs such as Shattered and the Warden.": "Aumenta el daño contra criaturas de sculk como el destrozado y el warden.",
   "Increases damage from sonic blasts.": "Aumenta el daño de las explosiones sónicas.",
   "Increases the range of sonic blasts.": "Aumenta el alcance de las explosiones sónicas.",
   "Iron Equipment": "Equipo de hierro",
@@ -88,6 +90,7 @@
   "Potion of Glowing": "Poción de luminiscencia",
   "Potted Blooming Stem": "Tallo florecido en maceta",
   "Press %s to boost": "Pulsa %s para impulsarte",
+  "Protect yourself with a full set of Warden Armor": "Protégete con un conjunto completo de armadura de warden",
   "Purple Sculk Transmitter": "Transmisor de sculk morado",
   "Raw Angler Fish": "Pez rape crudo",
   "Red Sculk Transmitter": "Transmisor de sculk rojo",
@@ -122,6 +125,7 @@
   "Sorrow Pot Spawn Egg": "Huevo de aparición de vasija de tristeza",
   "Soundproof Glass": "Cristal insonorizado",
   "Splash Potion of Glowing": "Poción arrojadiza de luminiscencia",
+  "Spreads sculk when mobs are killed.": "Propaga sculk cuando las criaturas mueren.",
   "Staff booms": "El báculo retumba",
   "Stalker takes notice": "El asechador se percata",
   "Stripped Blooming Stem": "Tallo florecido sin corteza",
@@ -135,6 +139,7 @@
   "Wayfinder Gloomsherd": "Trozos de penumbra de buscador",
   "White Sculk Transmitter": "Transmisor de sculk blanco",
   "Yellow Sculk Transmitter": "Transmisor de sculk amarillo",
-  "You feel something pulling you toward the source...": "Sientes algo que te atrae hacia la fuente..."
+  "You feel something pulling you toward the source...": "Sientes algo que te atrae hacia la fuente...",
+  "You feel something pulling you towards the source...": "Sientes algo que te arrastra hacia la fuente..."
  }
 }

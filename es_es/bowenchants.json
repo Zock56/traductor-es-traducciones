@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically fires the bow once it reaches full draw while the player keeps using it.": "Dispara el arco automáticamente en cuanto se carga por completo mientras el jugador lo sigue usando.",
+  "Enhanced Fast Draw": "Tiro rápido mejorado",
+  "Enhanced Power": "Poder mejorado",
+  "Fast Draw": "Tiro rápido",
+  "Greatly increases bow damage.": "Aumenta enormemente el daño del arco.",
+  "Greatly reduces bow draw time.": "Reduce enormemente el tiempo de carga del arco.",
+  "Machine Draw": "Tiro de máquina",
+  "Reality Fracture": "Fractura de la realidad",
+  "Reduces bow draw time.": "Reduce el tiempo de carga del arco.",
+  "Reduces invulnerability frames on attacked entities by 20% per level.": "Reduce los fotogramas de invulnerabilidad en las entidades atacadas un 20% por nivel."
+ }
+}

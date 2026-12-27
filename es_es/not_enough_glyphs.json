@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Glyph of Chaining": "Glifo de encadenamiento",
+  "Glyph of Echoing Projectile": "Glifo de proyectil eco",
+  "Glyph of Filtering: Animal": "Glifo de filtrado: Animal",
+  "Glyph of Filtering: Baby": "Glifo de filtrado: Bebé",
+  "Glyph of Filtering: Block": "Glifo de filtrado: Bloque",
+  "Glyph of Filtering: Entity": "Glifo de filtrado: Entidad",
+  "Glyph of Filtering: Item": "Glifo de filtrado: Objeto",
+  "Glyph of Filtering: Living": "Glifo de filtrado: Ser vivo",
+  "Glyph of Filtering: Living, Not Monster": "Glifo de filtrado: Ser vivo, no monstruo",
+  "Glyph of Filtering: Living, Not Player": "Glifo de filtrado: Ser vivo, no jugador",
+  "Glyph of Filtering: Mature": "Glifo de filtrado: Maduro",
+  "Glyph of Filtering: Monster": "Glifo de filtrado: Monstruo",
+  "Glyph of Filtering: Player": "Glifo de filtrado: Jugador",
+  "Glyph of Flatten": "Glifo de aplanar",
+  "Glyph of Plow": "Glifo de arar",
+  "Glyph of Propagate Orbit": "Glifo de propagar órbita",
+  "Glyph of Propagate Plane": "Glifo de propagar plano",
+  "Glyph of Ray": "Glifo de rayo",
+  "Glyph of Reverse Direction": "Glifo de invertir dirección",
+  "This projectile seek the nearest entity and follow it, will behave as a classic projectile while there are no valid targets. Players will only be targeted if augmented by Sensitive.": "Este proyectil busca a la entidad más cercana y la sigue; se comportará como un proyectil clásico mientras no haya objetivos válidos. Los jugadores solo serán seleccionados como objetivo si se mejora con Sensibilidad.",
+  "Wild Magic": "Magia salvaje"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "ME Source Cells can be crafted with an ME Source Cell Housing. They will store many jars' worth of source within an Applied Energistics 2 ME system.": "Las células de fuente ME se pueden craftear con un armazón de célula de fuente ME. Almacenan el equivalente a muchos tarros de fuente dentro de un sistema ME de Applied Energistics 2.",
+  "The ME Source Converter converts source into AE energy. Attach it to an ME network and feed it source with a relay in order to power the network itself simply using source.": "El conversor de fuente ME convierte fuente en energía AE. Conéctalo a una red ME y aliméntalo con fuente usando un relé para abastecer de energía a la red utilizando únicamente fuente.",
+  "The Source Converter comes in both block and cable part form.": "El conversor de fuente está disponible tanto en forma de bloque como de pieza de cable."
+ }
+}

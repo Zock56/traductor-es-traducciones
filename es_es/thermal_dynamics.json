@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Attachment: Filter": "Accesorio: filtro",
+  "Attachment: Redstone Flux Limiter": "Accesorios: limitador de redstone Flux",
+  "Attachment: Servo": "Accesorio: servo",
+  "Attachment: Turbo-Servo": "Accesorio: turboservo",
+  "Fluid Distribution Interface": "Interfaz de distribución de fluidos",
+  "Fluiduct": "Conducto de fluido",
+  "Fluiduct (Windowed)": "Conducto de fluido (con ventana)",
+  "Fluxduct": "Conducto de flux",
+  "Logistical Item Buffer": "Búfer de objetos logístico",
+  "Place items containing fluid in slots to add the fluid to the filter list.": "Coloca objetos que contengan fluidos en las ranuras para añadir el fluido a la lista de filtrado.",
+  "RF Distribution Interface": "Interfaz de distribución de RF"
+ }
+}

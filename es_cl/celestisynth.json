@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "This item is no longer usable. Please convert this block into the Starlit Factory in the crafting grid!": "Este objeto ya no se puede usar. ¡Convierte este bloque en la Fábrica estrellada en la cuadrícula de crafteo!",
+  "When receiving damage, the armor burst out a circle of flame, dealing damage and burning surrounding targets. Each piece increases the damage of the burst and the duration of the fire.": "Al recibir daño, la armadura libera un círculo de fuego que inflige daño y deja en llamas a los objetivos cercanos. Cada pieza aumenta el daño de la explosión y la duración del fuego.",
+  "When the wearer is hurt, the armor has a 1/5 chance to significantly reduce the damage received. Each piece increases the damage reduction value.": "Cuando quien la lleva recibe daño, la armadura tiene una probabilidad de 1/5 de reducir significativamente el daño recibido. Cada pieza aumenta el valor de reducción de daño."
+ }
+}
