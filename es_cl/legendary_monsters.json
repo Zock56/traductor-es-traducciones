@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "25% Chance of turning your attack into bypass armor AOE, (your current WeaponDamage / 2) upon landing a crit": "25% de probabilidad de convertir tu ataque en un área de efecto (AOE) que ignora la armadura (tu daño de arma actual / 2) al asestar un golpe crítico",
+  "Combine with another key part to create Somber Key": "Combínala con otra parte de llave para crear una llave sombría",
+  "Fill it with Annihilation Lanterns to set spawn point in the end": "Llénalo con linternas de aniquilación para establecer tu punto de reaparición en el End",
+  "I am.. free.. I'll face the final battle once again": "Soy... libre... Enfrentaré la batalla final una vez más",
+  "Protects you against weakness and slowness": "Te protege contra debilidad y lentitud",
+  "Right click in the middle with a Somber Key to break a lock": "Haz clic derecho en el medio con una llave sombría para romper un cerrojo",
+  "When you are at half a health or lower an Annihilation Supernova explodes at your position, and you become invulnerable for 3 seconds.": "Cuando te queda la mitad de la vida o menos, una supernova de aniquilación explota en tu posición y te vuelves invulnerable durante 3 segundos.",
+  "You don't aggro endermen when you look at them, Press 'C' key to instantly teleport to position you are looking at (in 15 block range)": "Los endermans no se vuelven agresivos cuando los miras. Presiona la tecla 'C' para teletransportarte al instante a la posición a la que estás mirando (en un alcance de 15 bloques)",
+  "§6-Place on soul sand for faster hatching time.": "§6-Colócalo sobre arena de almas para que el tiempo de eclosión sea más rápido.",
+  "§6Right - Click on a Block to summon a Mossy Golem that makes crops grow way faster while near ungrown crops ": "§6Haz clic derecho en un bloque para invocar un golem musgoso que hace que los cultivos crezcan mucho más rápido cuando está cerca de cultivos no crecidos",
+  "§7And don't get fooled by the ammo system! it's unbreakable! automatically reloads with Annihilation Bottles in inventory ": "§7¡Y no te dejes engañar por el sistema de munición! ¡Es irompible! Se recarga automáticamente con botellas de aniquilación en el inventario",
+  "§7Deals less damage than guard but can do fast combos and can block incoming attacks": "§7Inflige menos daño que el guardia, pero puede hacer combos rápidos y bloquear ataques entrantes",
+  "§7Deals more damage and in bigger ARC than knight but is slower.": "§7Inflige más daño y en un arco más grande que el caballero, pero es más lento.",
+  "§7During Portal summoning nearby entities are affected by their gravity pull.": "§7Durante la invocación de los portales, las entidades cercanas se ven afectadas por su tirón de gravedad.",
+  "§7Hold right click + shift for 0.5s to perform area attack, and to shoot 3 small Annihilation Bombs [8 damage bypass armor]. Cooldown appears after hitting an entity with area attack": "§7Mantén presionado el clic derecho + mayús durante 0,5 s para realizar un ataque de área y disparar 3 bombas de aniquilación pequeñas [8 de daño ignorando armadura]. El enfriamiento aparece después de golpear a una entidad con el ataque de área",
+  "§7Hold right click for 1.5s to shoot an Annihilation Beam": "§7Mantén presionado el clic derecho durante 1,5 s para disparar un rayo de aniquilación",
+  "§7Hold right click for 1.5s to summon Annihilation Portals in a Star pattern.": "§7Mantén presionado el botón derecho durante 1.5 s para invocar portales de aniquilación en forma de estrella.",
+  "§7Obtainable by killing Bombers in the desert, at night": "§7Se puede obtener matando bombarderos en el desierto, de noche",
+  "§7Place it down and wait, to hatch Skeloraptor, once fully grown tame it with raw meat,": "§7Colócalo y espera para eclosionar un esqueloraptor. Una vez que crezca por completo, domáselo con carne cruda,",
+  "§7Shift + Hold right click for 1.5s to shoot Cluster Annihilation Bomb": "§7Mayús + mantén presionado el clic derecho durante 1,5 s para disparar una bomba de aniquilación de racimo",
+  "§7You can re-color him while holding valuable materials or change it's behavior state with shift + right click.": "§7Puedes cambiarle el color si sostienes materiales valiosos o cambiar su estado de comportamiento con mayús + clic derecho.",
+  "§7and can help you during fights. Golem is automatically tamed. It can be respawned easily after death ": "§7y puede ayudarte durante los combates. El golem se doma automáticamente. Se puede volver a invocar fácilmente tras morir",
+  "§7can be easily respawned after death using iron ingots and deactivated summoner": "§7Se puede reanimar fácilmente después de morir usando lingotes de hierro y el invocador desactivado",
+  "§7you can ride it and make it attack while you are riding it (Skeletosaurus attack Patterns)": "§7puedes montarlo y hacer que ataque mientras lo montas (patrones de ataque del esqueletosaurio)",
+  "§7you can use 'R' key to roar and scare mobs.": "§7puedes usar la tecla 'R' para rugir y asustar a los monstruos.",
+  "§fShift + Right Click on golem to enable '§aStand Still Mode§7'": "§fMayús + Clic derecho en el golem para activar el '§amodo de mantenerse firme§7'"
+ }
+}

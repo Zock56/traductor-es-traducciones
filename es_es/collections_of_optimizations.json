@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Blends biome colours from a cached, incrementally summed grid instead of resampling every biome under every block. Colours are unchanged. Only affects the paths Embeddium does not already handle, such as particles and map mods.": "Combina los colores de los biomas a partir de una cuadrícula en caché sumada de forma incremental en lugar de volver a muestrear cada bioma bajo cada bloque. Los colores no cambian. Solo afecta a las rutas que Embeddium aún no gestiona, como partículas y mods de mapas.",
+  "Fast Biome Blend": "Mezcla rápida de biomas"
+ }
+}

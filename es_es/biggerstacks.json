@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Command must be run by a player": "El comando debe ser ejecutado por un jugador",
+  "Configure stack limit": "Configurar límite de acumulación",
+  "Enchanted books": "Libros encantados",
+  "Enchanted books stack limit": "Límite de acumulación de libros encantados",
+  "Exact Count: %s": "Cantidad exacta: %s",
+  "Normal items": "Objetos normales",
+  "Normal items stack limit": "Límite de acumulación de objetos normales",
+  "Potions": "Pociones",
+  "Potions stack limit": "Límite de acumulación de pociones",
+  "Save": "Guardar",
+  "This will overwrite your custom rules file!": "¡Esto sobrescribirá tu archivo de reglas personalizadas!"
+ }
+}

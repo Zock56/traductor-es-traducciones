@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Camera Smoothing Factor": "Factor de suavizado de cámara",
+  "Caps how much velocity can push camera pitch & roll, so high speed (elytra, knockback, etc.) doesn't fling the camera.": "Limita cuánta velocidad puede afectar a la inclinación y el balanceo de la cámara, para que una velocidad alta (élitros, empuje, etc.) no mueva la cámara de forma brusca.",
+  "Context Transition Smoothing": "Suavizado de transición de contexto",
+  "Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).": "Controla la interpolación global de la inclinación y el giro de la cámara. No afecta a la jugabilidad (apuntar).",
+  "How smooth should transitions between contextual profiles such as walking and swimming be.": "Indica la suavidad de las transiciones entre perfiles contextuales, como caminar y nadar.",
+  "Max Effective Speed": "Velocidad máxima efectiva"
+ }
+}

@@ -11,6 +11,7 @@
   "Tomato Rope Permanence": "Permanencia de la cuerda de tomate",
   "Tomato Vine Climbs Tagged Ropes": "Los tomates trepan por cuerdas etiquetadas",
   "Tomato crops hanging on rope will force-place a Rope block when broken. Due to technical limitations, this affects things such as commands, making them fail to 'setblock' this block on the first attempt.\n\nDisable this if this block is preventing you from editing a region in creative or with commands. For normal gameplay, I recommend leaving this enabled.": "Los cultivos de tomate que cuelguen de una cuerda forzarán la colocación de un bloque de Cuerda al romperse. Debido a limitaciones técnicas, esto afecta a cosas como los comandos, haciendo que fallen al intentar usar 'setblock' con este bloque en el primer intento.\n\nDesactiva esto si este bloque te impide editar una región en creativo o con comandos. Para el juego normal, recomiendo dejarlo activado.",
+  "Wheat can be turned into Dough by crafting it with a Water Bucket. But don't worry, the bucket's water won't be depleted!": "El trigo se puede convertir en masa fabricándolo con un cubo con agua. ¡Pero no te preocupes, el agua del cubo no se agotará!",
   "Which rope should Tomato Vines leave behind when broken?": "¿Qué cuerda deben dejar los tomates al romperse?"
  }
 }

@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Extra Data Model (%s, %s, %s, %s)": "Modelo de datos extra (%s, %s, %s, %s)",
+  "Extra Model Framework": "Marco de modelo extra",
+  "Merger Camera": "Cámara de fusión",
+  "Setting Card": "Tarjeta de configuración",
+  "Simulator Modeling": "Modelado de simulador",
+  "Ultimate Loot Fabricator V1": "Fabricador de botín supremo v1",
+  "Ultimate Loot Fabricator V2": "Fabricador de botín supremo v2",
+  "Ultimate Loot Fabricator V3": "Fabricador de botín supremo v3",
+  "Ultimate Loot Fabricator V4": "Fabricador de botín supremo v4",
+  "Ultimate Simulation Chamber V1": "Cámara de simulación suprema v1",
+  "Ultimate Simulation Chamber V2": "Cámara de simulación suprema v2",
+  "Ultimate Simulation Chamber V3": "Cámara de simulación suprema v3",
+  "Ultimate Simulation Chamber V4": "Cámara de simulación suprema v4",
+  "Upgrade: Data": "Mejora: Datos",
+  "Upgrade: Speed": "Mejora: Velocidad",
+  "Upgrade: Tier": "Mejora: Nivel"
+ }
+}
