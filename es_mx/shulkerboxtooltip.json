@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Generic Container": "Contenedor genérico",
+  "Generic Container Preview": "Vista previa del contenedor genérico",
+  "If on, items with the container data component\nthat are not explicitly supported will still show a preview,\nas if they were a shulker box.": "Si está activado, los objetos con el componente de datos del contenedor\nque no están explícitamente admitidos seguirán mostrando una vista previa,\ncomo si fueran una caja de shulker."
+ }
+}
