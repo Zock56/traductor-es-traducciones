@@ -10191,6 +10191,16 @@
    "revisadas": 0,
    "ia": 109
   },
+  "es_mx/agcraftcompat.json": {
+   "hash": "f0b862610044ee25",
+   "revisadas": 0,
+   "ia": 8
+  },
+  "es_mx/agricraft.json": {
+   "hash": "ff7cb175d0392161",
+   "revisadas": 0,
+   "ia": 436
+  },
   "es_mx/ags_hud_texts.json": {
    "hash": "5289b3a8c8328282",
    "revisadas": 0,
@@ -10590,6 +10600,11 @@
    "hash": "6c630b2421ddd540",
    "revisadas": 0,
    "ia": 2
+  },
+  "es_mx/bettercopper.json": {
+   "hash": "fc6f860ce40eb450",
+   "revisadas": 0,
+   "ia": 29
   },
   "es_mx/betterdeserttemples.json": {
    "hash": "a30a0f078d0d38c6",
@@ -11287,9 +11302,9 @@
    "ia": 4
   },
   "es_mx/craftingtweaks.json": {
-   "hash": "9ca2f50e5c685c4b",
+   "hash": "06a721a073123801",
    "revisadas": 0,
-   "ia": 13
+   "ia": 15
   },
   "es_mx/crafttweaker.json": {
    "hash": "57d0f203bf6a24ed",
@@ -11302,19 +11317,34 @@
    "ia": 2
   },
   "es_mx/create.json": {
-   "hash": "b304b2c0f2da54e9",
+   "hash": "db364884d9c27a43",
    "revisadas": 0,
-   "ia": 230
+   "ia": 234
   },
   "es_mx/create_ae_generator.json": {
    "hash": "402984f6bd98ce2e",
    "revisadas": 0,
    "ia": 9
   },
+  "es_mx/create_central_kitchen.json": {
+   "hash": "d6dc95ba4a64b264",
+   "revisadas": 0,
+   "ia": 33
+  },
   "es_mx/create_confectionery.json": {
    "hash": "2e6e16f57d719bb7",
    "revisadas": 0,
    "ia": 82
+  },
+  "es_mx/create_connected.json": {
+   "hash": "0a06cafa56c62c48",
+   "revisadas": 0,
+   "ia": 57
+  },
+  "es_mx/create_dragons_plus.json": {
+   "hash": "e4ddc084e8093c83",
+   "revisadas": 0,
+   "ia": 33
   },
   "es_mx/create_hc.json": {
    "hash": "33a470328e1bcdc5",
@@ -11440,6 +11470,11 @@
    "hash": "5b230cc26e3e9422",
    "revisadas": 0,
    "ia": 74
+  },
+  "es_mx/cucumber.json": {
+   "hash": "750da0b17faad930",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/cull-less-leaves.json": {
    "hash": "e040ea37efcf73ac",
@@ -11585,6 +11620,11 @@
    "hash": "8d90a76e7c56fc00",
    "revisadas": 0,
    "ia": 3
+  },
+  "es_mx/defaultworldtype.json": {
+   "hash": "2e446eced3a467a1",
+   "revisadas": 0,
+   "ia": 9
   },
   "es_mx/deleteworldstotrash.json": {
    "hash": "8ea3584a6f347d02",
@@ -11982,9 +12022,9 @@
    "ia": 2
   },
   "es_mx/exdeorum.json": {
-   "hash": "56f72e47e5fab99c",
+   "hash": "bf2a87a648bcc0dc",
    "revisadas": 0,
-   "ia": 240
+   "ia": 256
   },
   "es_mx/exnihilosequentia.json": {
    "hash": "9e2a24f7ce2b2b50",
@@ -12112,9 +12152,9 @@
    "ia": 195
   },
   "es_mx/farmersdelight.json": {
-   "hash": "218deaa4df614ae1",
+   "hash": "36e41d49488d4ff8",
    "revisadas": 0,
-   "ia": 251
+   "ia": 260
   },
   "es_mx/farmersknives.json": {
    "hash": "0b71614a232d81ca",
@@ -12267,9 +12307,9 @@
    "ia": 59
   },
   "es_mx/ftblibrary.json": {
-   "hash": "e6d802c0a436ca7e",
+   "hash": "bf06a5e7a25b102c",
    "revisadas": 0,
-   "ia": 42
+   "ia": 43
   },
   "es_mx/ftbmaterials.json": {
    "hash": "ce7ee075a2ac561d",
@@ -12277,9 +12317,9 @@
    "ia": 540
   },
   "es_mx/ftbquests.json": {
-   "hash": "bdf240fe6a46d27a",
+   "hash": "b8fbcd531b694aa5",
    "revisadas": 0,
-   "ia": 43
+   "ia": 72
   },
   "es_mx/ftbquesttransl.json": {
    "hash": "84d895aa6a235f96",
@@ -12287,9 +12327,14 @@
    "ia": 71
   },
   "es_mx/ftbteams.json": {
-   "hash": "38af96349f5f8044",
+   "hash": "6335c282aab06747",
    "revisadas": 0,
-   "ia": 9
+   "ia": 17
+  },
+  "es_mx/ftbultimine.json": {
+   "hash": "d9aa74a143d0f471",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/fwa.json": {
    "hash": "335ee0da3ae4042a",
@@ -12667,9 +12712,9 @@
    "ia": 33
   },
   "es_mx/inventorysorter.json": {
-   "hash": "406ceb178eb6fdc0",
+   "hash": "7e94ac2923d55b74",
    "revisadas": 0,
-   "ia": 47
+   "ia": 70
   },
   "es_mx/invmove.json": {
    "hash": "b404d5fb034d352d",
@@ -12727,9 +12772,9 @@
    "ia": 3
   },
   "es_mx/jade.json": {
-   "hash": "8481ed7337a43099",
+   "hash": "5d5856366e16c821",
    "revisadas": 0,
-   "ia": 251
+   "ia": 256
   },
   "es_mx/jadeaddons.json": {
    "hash": "e0be739e5e745259",
@@ -12757,9 +12802,9 @@
    "ia": 3
   },
   "es_mx/jei.json": {
-   "hash": "42ac2036e34ec968",
+   "hash": "bace84c6271c85c5",
    "revisadas": 0,
-   "ia": 368
+   "ia": 370
   },
   "es_mx/jei_mekanism_multiblocks.json": {
    "hash": "d7ea1c19ab3c8841",
@@ -12852,9 +12897,9 @@
    "ia": 26
   },
   "es_mx/kubejs.json": {
-   "hash": "8255ddeaba5617cd",
+   "hash": "1fd20543e42c9474",
    "revisadas": 0,
-   "ia": 242
+   "ia": 253
   },
   "es_mx/kyrptconfig.json": {
    "hash": "0324c019e8f0a6c3",
@@ -13606,6 +13651,11 @@
    "revisadas": 0,
    "ia": 2
   },
+  "es_mx/neoforge.json": {
+   "hash": "0dba291adbc5f404",
+   "revisadas": 0,
+   "ia": 50
+  },
   "es_mx/neruina.json": {
    "hash": "2d8a2b7b27a600be",
    "revisadas": 0,
@@ -13846,6 +13896,16 @@
    "revisadas": 0,
    "ia": 21
   },
+  "es_mx/planetary_agriculture.json": {
+   "hash": "4ec28e6b3eb809b6",
+   "revisadas": 0,
+   "ia": 21
+  },
+  "es_mx/planetaryterraforming.json": {
+   "hash": "c159eaabf63f1bb7",
+   "revisadas": 0,
+   "ia": 183
+  },
   "es_mx/playershells.json": {
    "hash": "1ce51bfa14730702",
    "revisadas": 0,
@@ -14081,6 +14141,11 @@
    "revisadas": 0,
    "ia": 50
   },
+  "es_mx/realms.json": {
+   "hash": "15361c9f8c140097",
+   "revisadas": 0,
+   "ia": 2
+  },
   "es_mx/reblured.json": {
    "hash": "24301cf0831af252",
    "revisadas": 0,
@@ -14185,6 +14250,11 @@
    "hash": "52a2b9b4b64bdea8",
    "revisadas": 0,
    "ia": 54
+  },
+  "es_mx/resourcefulconfig.json": {
+   "hash": "ec58708baf3fbe48",
+   "revisadas": 0,
+   "ia": 8
   },
   "es_mx/resourcepackoverrides.json": {
    "hash": "b9de84c4c8e76bd6",
@@ -14446,6 +14516,11 @@
    "revisadas": 0,
    "ia": 5
   },
+  "es_mx/shulkerboxtooltip.json": {
+   "hash": "0a66acef1caaabb5",
+   "revisadas": 0,
+   "ia": 3
+  },
   "es_mx/silentgear.json": {
    "hash": "3270fe7a4b7d899c",
    "revisadas": 0,
@@ -14527,9 +14602,9 @@
    "ia": 22
   },
   "es_mx/sodium.json": {
-   "hash": "d7b0f8ee03f40ae2",
+   "hash": "91a1a9f5d8410b11",
    "revisadas": 0,
-   "ia": 204
+   "ia": 214
   },
   "es_mx/sodiumdynamiclights.json": {
    "hash": "d28088bceb0794b1",

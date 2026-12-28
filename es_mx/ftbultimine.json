@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "If true, show a feedback message with the new shape on the hotbar when the Ultimining shape is changed": "Si es verdadero, muestra un mensaje de retroalimentación con la nueva forma en la barra de acceso rápido cuando se cambia la forma de Ultimining",
+  "If true, the equipped tool must be valid for the block being ultimined,\ni.e. it must be able to harvest dropped items\nSee also 'Require Tool to Ultimine'": "Si es verdadero, la herramienta equipada debe ser válida para el bloque que se está ultimineando,\npor ejemplo, debe poder cosechar los ítems soltados\nVer también 'Require Tool to Ultimine'",
+  "Multiples of 0.25 are recommended for best font appearance": "Se recomiendan múltiplos de 0.25 para una mejor apariencia de la fuente"
+ }
+}

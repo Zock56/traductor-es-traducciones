@@ -10,6 +10,8 @@
   "Disabled Addons": "Complementos desactivados",
   "Hide Vanilla Crafting Guide": "Ocultar guía de fabricación de Vanilla",
   "If set to true, right-clicking the result slot in a crafting table will craft a full stack.": "Si se establece en verdadero, hacer clic derecho en la ranura de resultado en una Mesa de trabajo fabricará una pila completa.",
+  "Offset from the right when repositioning the vanilla recipe book button.": "Desplazamiento desde la derecha al reposicionar el botón del libro de recetas vanilla.",
+  "Offset from the top when repositioning the vanilla recipe book button.": "Desplazamiento desde la parte superior al reposicionar el botón del libro de recetas vanilla.",
   "Right-click Crafts Stack": "Pila de fabricación al clic derecho",
   "Set this to false if you want the (de)compress feature to work outside of crafting GUIs (only works if installed on server while in the player inventory)": "Establece esto en falso si quieres que la función de (des)compresión funcione fuera de las interfaces de fabricación (solo funciona si está instalado en el servidor mientras está en el inventario del jugador)",
   "Set to 'DEFAULT' to enable both buttons and hotkeys. Set to 'BUTTONS' to enable buttons only. Set to 'HOTKEYS' to enable hotkeys only. Set to 'DISABLED' to disable completely.": "Establécelo en 'DEFAULT' para habilitar botones y teclas de acceso rápido. Establécelo en 'BUTTONS' para habilitar solo botones. Establécelo en 'HOTKEYS' para habilitar solo teclas de acceso rápido. Establécelo en 'DISABLED' para desactivarlo por completo.",

@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allowed World Types": "Tipos de mundo permitidos",
+  "Default World Type": "Tipo de mundo predeterminado",
+  "Disable Button": "Desactivar botón",
+  "Disabled by DefaultWorldType": "Desactivado por DefaultWorldType",
+  "Dive deeper": "Profundizar",
+  "Flatland Settings": "Configuración de plano",
+  "The name from the world type which should be selected by default": "El nombre del tipo de mundo que debe seleccionarse por defecto",
+  "Type in a valid generation setting for flat world type. Only works if world-type if 'minecraft:flat'.": "Escribe una configuración de generación válida para el tipo de mundo plano. Solo funciona si el tipo de mundo es 'minecraft:flat'.",
+  "World Preset": "Preajuste de mundo"
+ }
+}
