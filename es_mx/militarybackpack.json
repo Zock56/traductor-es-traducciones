@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allows supported weapons to use compatible ammunition stored in this backpack\nUse the filter to restrict which ammunition can be used": "Permite que las armas compatibles usen munición compatible almacenada en esta mochila\nUsa el filtro para restringir qué munición puede usarse",
+  "Ammo Filter": "Filtro de munición",
+  "Ammo Reload Upgrade": "Mejora de recarga de munición",
+  "Ammo Reload Upgrade Settings": "Configuración de mejora de recarga de munición",
+  "Desert Camouflage": "Camuflaje de desierto",
+  "Gravel Camouflage": "Camuflaje de grava",
+  "Jungle Camouflage": "Camuflaje de jungla",
+  "Nether Camouflage": "Camuflaje del Nether",
+  "Ocean Camouflage": "Camuflaje de océano",
+  "Snow Camouflage": "Camuflaje de nieve",
+  "Sophisticated Tactical Backpacks": "Mochilas tácticas sofisticadas"
+ }
+}

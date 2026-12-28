@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s couldn't handle the backlash from attacking %2$s": "%1$s no pudo soportar la represalia de atacar a %2$s",
+  "%1$s had their creativity zapped out of them": "%1$s perdió su creatividad",
+  "%1$s had their vital organs shut down by venom": "%1$s tuvo sus órganos vitales cerrados por veneno",
+  "%2$s watched %1$s have their body fail due to venom": "%2$s vio a %1$s fallar su cuerpo por veneno",
+  "Allows the user to see clearly under lava.": "Permite al usuario ver claramente bajo lava",
+  "Allows the user to walk on lava.": "Permite al usuario caminar sobre lava",
+  "Allows the user to walk on water.": "Permite al usuario caminar sobre el agua.",
+  "Burns attackers.": "Quema a los atacantes",
+  "Damages the user when attempting to build.": "Daña al usuario al intentar construir",
+  "Deals lethal damage to the user over time.": "Inflige daño letal al usuario con el tiempo.",
+  "Decreases -1.0 attack damage.": "Disminuye -1.0 de daño de ataque",
+  "Decreases all major stats slightly.": "Disminuye ligeramente todas las estadísticas principales",
+  "Decreases the tick rate of the user's active effects.": "Disminuye la tasa de ticks de los efectos activos del usuario",
+  "Disables advanced F3 and hides the user's health bar.": "Desactiva el F3 avanzado y oculta la barra de salud del usuario",
+  "Entities nearby the user will begin to glow.": "Las entidades cercanas al usuario comenzarán a brillar",
+  "Heals the user slowly while standing in fire.": "Cura al usuario lentamente mientras está en fuego.",
+  "Hurts attackers.": "Herida a los atacantes.",
+  "Increases +1.0 attack damage.": "Aumenta +1.0 de daño de ataque",
+  "Increases all major stats slightly.": "Aumenta ligeramente todas las estadísticas principales",
+  "Increases the tick rate of the user's active effects.": "Aumenta la frecuencia de ticks de los efectos activos del usuario.",
+  "Increases the user's attack damage the lower health out of max health they have.": "Aumenta el daño de ataque del usuario cuanto más bajo sea su salud respecto a la máxima",
+  "Increases the user's movement speed the lower health out of max health they have.": "Aumenta la velocidad de movimiento del usuario cuanto más bajo sea su salud respecto a la máxima",
+  "Multiplies the amount of damage taken.": "Multiplica la cantidad de daño recibido.",
+  "Prevents the user to heal any health.": "Evita que el usuario recupere salud",
+  "Prevents the user to heal from natural regeneration.": "Evita que el usuario recupere salud por regeneración natural",
+  "Reduces the user's max health, updates the health bar immediately.": "Reduce la salud máxima del usuario, actualiza la barra de salud inmediatamente",
+  "Teleports the user to their spawn location or world spawn if none is found.": "Teletransporta al usuario a su ubicación de aparición o al spawn mundial si no se encuentra.",
+  "When not sneaking, a trail of fire will emit from the user's feet.": "Cuando no está agachado, se emite una estela de fuego desde los pies del usuario."
+ }
+}
