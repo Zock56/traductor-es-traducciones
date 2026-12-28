@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Deals additional damage to Illager Beasts and Slowness II": "Inflige daño adicional a las bestias de los maldeanos y aplica Lentitud II",
+  "Enemies hit receive Deep Wound II. incompatible with Sharpness": "Los enemigos golpeados reciben Herida profunda II. Incompatible con Filo",
+  "Increases Grimoire rune missile damage and number of soul rings created when throwing a soul bomb for each level": "Aumenta el daño de los misiles de runa del grimorio y la cantidad de anillos de almas creados al lanzar una bomba de alma por cada nivel",
+  "Increases Scavenger Goggles enemy detection range by 5 each level": "Aumenta el alcance de detección de enemigos de las gafas de carroñero en 5 por cada nivel",
+  "When fully charged, your Runed Blade will have a chance to consume a soul and soul slash enemies": "Cuando esté totalmente cargada, tu espada rúnica tendrá la probabilidad de consumir un alma y realizar un corte de alma a los enemigos",
+  "§5hold§r §5§oSHIFT§r §5and §oRIGHT CLICK§r §5to raise them as undead followers": "§5mantén pulsado§r §5§oMAYÚS§r §5y haz §oCLICK DERECHO§r §5para resucitarlos como seguidores no-muertos",
+  "§5redirecting any damage taken to them and draining your blade's durability": "§5redirigiendo cualquier daño recibido hacia ellos y consumiendo la durabilidad de tu espada",
+  "§5to summon a Fallen Knight follower to aid you in battle temporarily": "§5para invocar temporalmente a un Caballero Caido que te ayudará en combate",
+  "§5§lSoul Nourish:§r §5Slain mobs will have their souls absorbed into the sword increasing your armor and healing all summoned followers": "§5§lNutrición de almas:§r §5Las almas de las criaturas abatidas serán absorbidas por la espada, lo que aumentará tu armadura y curará a todos los seguidores invocados",
+  "§5§lSoul Release:§r §5Press §oRIGHT CLICK§r §5to release a stored soul": "§5§lLiberación de alma:§r §5Pulsa §oCLICK DERECHO§r §5para liberar un alma almacenada",
+  "§5§lSoul Release:§r §5Press §oRIGHT CLICK§r §5while having at least 3 souls ": "§5§lLiberación de alma:§r §5Pulsa §oCLICK DERECHO§r §5mientras tengas al menos 3 almas ",
+  "§5§lSoul Siphon:§r §5Slain mobs will have their souls siphoned into the sword increasing it's damage": "§5§lSucción de almas:§r §5Las almas de las criaturas abatidas serán absorbidas por la espada, lo que aumentará su daño",
+  "§5§lSoul Split:§r §5Press§r §5§oSHIFT§r §5and §oRIGHT CLICK§r §5while having active followers to split your soul between them§r": "§5§lDivisión de alma:§r §5Pulsa§r §5§oMAYÚS§r §5y §oCLICK DERECHO§r §5mientras tengas seguidores activos para dividir tu alma entre ellos§r",
+  "§5§lSoul Ward:§r §5If fully charged, your blade will protect you from death, consuming all souls in the process": "§5§lGuardia de alma:§r §5Si está completamente cargada, tu espada te protegerá de la muerte y consumirá todas las almas en el proceso",
+  "§5§oRIGHT CLICK§r §5to shoot it as a soul bomb at the target location": "§5§oCLICK DERECHO§r §5para dispararla como una bomba de alma hacia la diana"
+ }
+}

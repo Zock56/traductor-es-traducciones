@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Access to a rite that increases your experience gains": "Acceso a un rito que aumenta tus ganancias de experiencia",
+  "Allows you to force your undead minions to remain seated": "Te permite obligar a tus súbditos no muertos a permanecer sentados",
+  "Ashkar is finally free, and leaves you a flying carpet as a token of gratitude": "Ashkar es finalmente libre y te deja una alfombra de vuelo como muestra de gratitud",
+  "Enhances your prayers at graves by granting multiple beneficial effects": "Mejora tus oraciones en las tumbas otorgando múltiples efectos beneficiosos",
+  "Flying mounts are not allowed on the server": "Las monturas voladoras no están permitidas en el servidor",
+  "Provides a copy of the scrolls already obtained from a narrative\n/tbreadable <narrative>": "Proporciona una copia de los pergaminos ya obtenidos de una narrativa\n/tbreadable <narrative>",
+  "Right click on a suitable block to play the melody associated with a learned ritual": "Haz clic derecho en un bloque adecuado para tocar la melodía asociada a un ritual aprendido",
+  "Scales guiscreens to be larger as possible": "Escala las pantallas de la interfaz para que sean lo más grandes posible",
+  "The carpet can carry you through the air or underwater in the direction of your gaze": "La alfombra puede llevarte por el aire o bajo el agua en la dirección de tu mirada",
+  "The flying carpet is a mount that lets you travel through the air and underwater, moving in the direction you're looking.\nSummon it with a right-click (or shift right-click to summon it without mounting directly).\nIt recharges by hovering over soul sand.": "La alfombra de vuelo es una montura que te permite viajar por el aire y bajo el agua, moviéndote en la dirección hacia la que miras.\nInvócala con clic derecho (o mayús + clic derecho para invocarla sin montarte directamente).\nSe recarga flotando sobre arena de almas.",
+  "The shared memory has claimed part of the knowledge": "La memoria compartida ha reclamado parte del conocimiento",
+  "You have found all scroll parts, now you can discover how to learn this forgotten knowledge": "Has encontrado todas las partes del pergamino, ahora puedes descubrir cómo aprender este conocimiento olvidado",
+  "You have just unlocked a forgotten knowledge that increases your experience gains": "Acabas de desbloquear un conocimiento olvidado que aumenta tus ganancias de experiencia",
+  "You have made progress in discovering a forgotten knowledge": "Has progresado en el descubrimiento de un conocimiento olvidado",
+  "You have received the previously obtained scrolls of the story %1$s: %2$s/%3$s": "Has recibido los pergaminos previamente obtenidos de la historia %1$s: %2$s/%3$s",
+  "You need to find all parts of Erdos's Fragments": "Necesitas encontrar todas las partes de los Fragmentos de Erdos",
+  "You need to find all parts of Nights of Nour": "Necesitas encontrar todas las partes de las Noches de Nour",
+  "You ordered an undead servant to sit or stand with the bone scepter": "Ordenaste a un sirviente no muerto que se sentara o se levantara con el cetro de hueso",
+  "You played the melody well but nothing happens": "Tocaste bien la melodía, pero no ocurre nada",
+  "chance of obtaining structures with the Lost Tablets": "probabilidad de obtener estructuras con las Tablas perdidas",
+  "config chance_enchanted_grave_key is set to a value <= 0": "la configuración chance_enchanted_grave_key tiene un valor establecido <= 0"
+ }
+}

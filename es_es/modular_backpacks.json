@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Maximum Protection": "Máxima protección",
+  "Netherite Buckler": "Broquel de netherita",
+  "Upgrade a reinforced buckler to protect you and your backpack": "Mejora un broquel reforzado para protegerte a ti y a tu mochila",
+  "| Armor from all bucklers is limited to 6 total points": "| La armadura de todos los broqueles está limitada a un total de 6 puntos",
+  "| Prevents a Backpack from burning": "| Evita que una mochila arda",
+  "| Provides 3 Armor Points when in a Module slot": "| Proporciona 3 puntos de armadura al estar en una ranura de módulo",
+  "| Provides 5% knockback resist per Netherite Buckler, up to 10%": "| Proporciona un 5% de resistencia al empuje por cada broquel de netherita, hasta un 10%"
+ }
+}

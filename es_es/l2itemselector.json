@@ -13,12 +13,14 @@
   "L2 Item Selector": "L2 Item Selector",
   "L2 Item Selector Client Configuration": "Configuración del cliente de L2 Item Selector",
   "L2 Item Selector Configuration": "Configuración de L2 Item Selector",
+  "L2Mods Keys": "Teclas de L2Mods",
   "Left": "Izquierda",
   "Max width for info box. 0.5 means half screen. default: 0.3\nRange: 0.0 ~ 0.5": "Ancho máximo para el cuadro de información. 0.5 significa media pantalla. Predeterminado: 0.3\nRango: 0.0 ~ 0.5",
   "Render selector only when pressing [Hold Selection]": "Mostrar el selector solo al pulsar [Mantener selección]",
   "Right": "Derecha",
   "Scroll for selection only when pressing [Hold Selection]": "Desplazarse para seleccionar solo al pulsar [Mantener selección]",
   "Swap": "Intercambiar",
-  "Up": "Arriba"
+  "Up": "Arriba",
+  "Wheel": "Rueda"
  }
 }
