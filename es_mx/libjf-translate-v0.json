@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Google": "Google",
+  "LibJF Translate v1": "LibJF Translate v1",
+  "LibreTranslate": "LibreTranslate",
+  "LibreTranslate Host": "Servidor de LibreTranslate",
+  "NOOP": "NOOP",
+  "The host of LibreTranslate to use if that is selected": "El servidor de LibreTranslate a utilizar si se selecciona esta opción.",
+  "The service to use for translation. Other mods may access services directly, but this should be used": "El servicio a utilizar para la traducción. Otros mods pueden acceder a los servicios directamente, pero esta opción debe utilizarse.",
+  "Translation Service": "Servicio de traducción"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A profile session is already running.": "Ya se está ejecutando una sesión de perfil.",
+  "Basin Memoization": "Memoización de cuenca",
+  "Create: Advanced Optimization is disabled; the profiler cannot start.": "Create: Advanced Optimization está desactivado; el perfilador no puede iniciarse.",
+  "Diagnostics are disabled.": "Los diagnósticos están desactivados.",
+  "Diagnostics are disabled; the profiler cannot collect data.": "Los diagnósticos están desactivados; el perfilador no puede recopilar datos.",
+  "Invalid profiler duration.": "Duración de perfilador inválida.",
+  "Mechanical Crafter Memoization": "Memoización de ensamblador mecánico",
+  "No active or completed profile session is available to export.": "No hay ninguna sesión de perfil activa o completada disponible para exportar.",
+  "No active profile session.": "No hay ninguna sesión de perfil activa.",
+  "Profiler sessions, cache statistics, recipe memoization caches, and package diagnostics were cleared.": "Las sesiones del perfilador, las estadísticas de caché, las memorizaciones de recetas y los diagnósticos de paquetes se han borrado.",
+  "Profiling started.": "Perfilado iniciado.",
+  "Profiling stopped.": "Perfilado detenido.",
+  "Reset": "Restablecer",
+  "Spout Cache": "Caché de surtidor",
+  "Stats": "Estadísticas",
+  "Status": "Estado"
+ }
+}

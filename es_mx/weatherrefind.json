@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Auto": "Automático",
+  "Auto uses vanilla weather with Iris/Oculus shaders.": "Auto utiliza el clima vanilla con shaders de Iris/Oculus.",
+  "Vanilla": "Vanilla",
+  "Vanilla restores rain, snow and weather sounds.": "Vanilla restaura la lluvia, la nieve y los sonidos del clima.",
+  "Weather Refind": "Clima Refind",
+  "Weather: %s": "Clima: %s"
+ }
+}

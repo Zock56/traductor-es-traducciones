@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Amount of Horrific Vehicular Accidents": "Cantidad de accidentes vehiculares horribles",
+  "Copy Entity UUID": "Copiar UUID de entidad",
+  "Copy Vehicle UUID": "Copiar UUID de vehículo",
+  "Distance Driven in a Vehicle": "Distancia recorrida en un vehículo",
+  "Distance Flown in an Aircraft": "Distancia volada en una aeronave",
+  "Distance as Passenger Princess": "Distancia como pasajero",
+  "Engine Hours Accumulated": "Horas de funcionamiento del motor",
+  "Fuel Burned in Total": "Combustible consumido en total",
+  "IV Vehicle List": "Lista de vehículos de IV",
+  "Immersive Vehicles": "Immersive Vehicles",
+  "Look At": "Observar",
+  "Mobs Ran Over with a Vehicle": "Criaturas atropelladas con un vehículo",
+  "Mute Vehicle": "Silenciar vehículo",
+  "No vehicle match": "No se encontraron vehículos que coincidan",
+  "No vehicles loaded": "No hay vehículos cargados",
+  "Passengers": "Pasajeros",
+  "Players Ran Over with a Vehicle": "Jugadores atropellados con un vehículo",
+  "Render IV Vehicles": "Renderizar vehículos de IV",
+  "Search by Name or UUID": "Buscar por nombre o UUID",
+  "Unmute Vehicle": "Desactivar silencio del vehículo",
+  "Vehicles Destroyed": "Vehículos destruidos"
+ }
+}

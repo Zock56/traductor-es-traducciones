@@ -18,6 +18,8 @@
   "Incompatible shader pack alert is enabled": "La alerta de paquete de shaders incompatible está activada",
   "Incompatible shader pack alert is now disabled": "La alerta de paquete de shaders incompatible ahora está desactivada",
   "Incompatible shader pack alert is now enabled": "La alerta de paquete de shaders incompatible ahora está activada",
+  "Shader pack %1$s may not work correctly": "El paquete de shaders %1$s podría no funcionar correctamente",
+  "Silence this alert": "Silenciar esta alerta",
   "The shader pack %1$s is not compatible": "El paquete de shaders %1$s no es compatible",
   "This shaderpack doesn't support the mod, you may experience visual glitches or other graphical issues.\nIf you encounter problems, consider contacting the shader pack developer.": "Este paquete de shaders no es compatible con el mod, es posible que experimentes fallos visuales u otros problemas gráficos.\nSi encuentras problemas, considera contactar al desarrollador del paquete de shaders.",
   "You may request Colorwheel support to the shader pack developer. You may also enable the %1$s for fully automatic support. There WILL BE graphical issues and extensive support WON'T be provided.": "Puedes solicitar soporte de Colorwheel al desarrollador del paquete de shaders. También puedes activar el %1$s para obtener soporte totalmente automático. HABRÁ problemas gráficos y NO se proporcionará soporte extensivo.",

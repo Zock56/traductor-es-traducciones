@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cannot teleport here: remote portal creation prevented!": "No se puede teletransportar aquí: la creación remota de portales está prohibida.",
+  "Chunk claiming mode": "Modo de reclamación de chunks",
+  "Circular Claiming": "Reclamación circular",
+  "Client Settings": "Configuración del cliente",
+  "Fire Spread Protection": "Protección contra la propagación de fuego",
+  "Flowing Fluid Protection": "Protección contra fluidos en movimiento",
+  "Freehand Claiming": "Reclamación a mano alzada",
+  "How to act if vanilla attempts to create a nether portal for a player in a chunk that's claimed by another team\nno_portal: allow the player to teleport but don't create a portal structure\nfailure: prevent teleportation completely\nallow: just go ahead and create the portal as normal": "Cómo actuar cuando el juego intenta crear un portal al Nether para un jugador en un chunk reclamado por otro equipo.\nno_portal: permite al jugador teletransportarse pero no crea una estructura de portal.\nfailure: impide completamente el teletransporte.\nallow: simplemente procede a crear el portal como de costumbre",
+  "If true, fire is prevented from spreading across claims owned by different teams (unless the target claim has public 'edit block' permissions defined).\nFalse by default; enabling this can potentially lead to server performance issues, especially when many blocks are on fire\nIf 'disable_protection' is set to true, this setting is ignored.": "Si es verdadero, se evita que el fuego se propague entre reclamaciones propiedad de diferentes equipos (a menos que la reclamación de destino tenga permisos públicos de 'editar bloque').\nFalso por defecto; habilitar esto puede potencialmente provocar problemas de rendimiento del servidor, especialmente cuando hay muchos bloques en llamas.\nSi 'disable_protection' está configurado como verdadero, esta configuración se ignora.",
+  "If true, fluids are prevented from flowing horizontally across claims owned by different teams (unless the target claim has public 'edit block' permissions defined).\nFalse by default; enabling this can potentially lead to server performance issues, since fluid flow ticks are checked very frequently, especially for large bodies of flowing fluids\nIf 'disable_protection' is set to true, this setting is ignored.": "Si es verdadero, se evita que los fluidos fluyan horizontalmente entre reclamaciones propiedad de diferentes equipos (a menos que la reclamación de destino tenga permisos públicos de 'editar bloque').\nFalso por defecto; habilitar esto puede potencialmente provocar problemas de rendimiento del servidor, ya que se comprueban los ticks del flujo de fluidos con mucha frecuencia, especialmente para grandes masas de fluidos en movimiento.\nSi 'disable_protection' está configurado como verdadero, esta configuración se ignora.",
+  "Nether Portal Creation": "Creación de portales al Nether",
+  "Rectangular Claiming": "Reclamación rectangular",
+  "Reminder: FTB Chunks admin bypass is currently enabled.\nYou can toggle this with '/ftbchunks admin bypass_protection'.": "Recordatorio: El bypass de administrador de FTB Chunks está actualmente habilitado.\nPuedes cambiar esto con el comando '/ftbchunks admin bypass_protection'.",
+  "Teleportation allowed, portal creation prevented": "Teletransporte permitido, creación de portal prohibida"
+ }
+}

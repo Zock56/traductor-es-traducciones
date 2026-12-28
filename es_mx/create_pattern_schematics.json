@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A single pattern schematic can be applied to a group of assembled deployers with Shift + Right Click": "Un solo esquema patrón puede aplicarse a un grupo de depósitos ensamblados con Shift + Clic derecho.",
+  "Additionally, the schematic can be rotated": "Además, el esquema puede rotarse.",
+  "Adjusting and Saving": "Ajustando y guardando",
+  "An _extended version of Create's schematic_ which allows contraptions and schematicannons to _repeat a design_ multiple times.": "Una versión _ampliada del esquema de Create_ que permite que las máquinas y los esquemáticos _repitan un diseño_ varias veces.",
+  "But moving the train further will result in the schematic repeating": "Pero mover el tren más lejos hará que el esquema se repita.",
+  "Clones get placed next to each other": "Los clones se colocan uno al lado del otro.",
+  "Creating a selection": "Creando una selección",
+  "Here, the schematic has been placed as usual": "Aquí, el esquema se ha colocado como de costumbre.",
+  "Infinite schematic printing with trains": "Impresión de esquemas infinita con trenes",
+  "Pattern Schematic And Quill": "Esquema y pluma",
+  "Pattern Schematic Paper Substitutes": "Sustitutos de papel para esquema patrón",
+  "Pattern Schematics": "Esquemas patrón",
+  "Printing patterns with pattern schematics": "Imprimiendo patrones con esquemas patrón",
+  "Printing with pattern schematics!": "¡Imprimiendo con esquemas patrón!",
+  "Schematic Paper Substitutes": "Sustitutos de papel para esquema",
+  "Select two _corner points_ using _R-Click_. Hold _Ctrl_ and Scroll to select locations mid-air.": "Selecciona dos _puntos de esquina_ usando _clic derecho_. Mantén presionada la tecla _Ctrl_ y usa la rueda del ratón para seleccionar ubicaciones en el aire.",
+  "Then, use a schematic table with an empty pattern schematic": "Luego, usa una tabla de esquemas con un esquema patrón vacío.",
+  "Then, using the clone tool in the options, the structure can be repeated": "Luego, usando la herramienta de clonado en las opciones, la estructura puede repetirse.",
+  "This rotation will then apply to all clones": "Esta rotación se aplicará a todos los clones.",
+  "To use pattern schematics, you must first save a schematic to use as a source": "Para usar esquemas patrón, primero debes guardar un esquema que se usará como fuente.",
+  "Use the table to upload the schematic": "Usa la tabla para cargar el esquema.",
+  "Used for _saving a Structure_ in your world to a _.nbt file_ or be printed immediately into a _pattern schematic_.": "Se utiliza para _guardar una Estructura_ en tu mundo en un archivo _.nbt_ o para imprimirla inmediatamente en un _esquema patrón_.",
+  "_Ctrl-Scroll_ on the faces to adjust the size, then R-Click again to Save.": "_Presiona Ctrl+Scroll_ en las caras para ajustar el tamaño, luego haz clic derecho nuevamente para guardar."
+ }
+}

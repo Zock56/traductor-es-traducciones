@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds Curios slot and rendering support to the Create Aeronautics Aviator Goggles, and remote LinkedTypewriter usage via Curios slot.": "Añade soporte para la ranura Curios y la representación visual de las Gafas de Aviador Aeronautics Create, y permite el uso remoto de la Máquina de Escribir Enlazada a través de la ranura Curios.",
+  "Aeronautics Curios Compat": "Compatibilidad con Curios para Aeronautics",
+  "Bound keys:": "Llaves asignadas:",
+  "Crouch, look at a Redstone Link and press %s to bind a key": "Agáchate, mira un Enlace de redstone y presiona %s para asignar una llave",
+  "Empty": "Vacío",
+  "Equip it in the Linked Typewriter Curios slot": "Equípalo en la ranura de Máquina de escribir enlazada de Curios",
+  "Hold %s for Curios usage": "Mantén %s para usar con Curios",
+  "Hold %s to see bound keys": "Mantén %s para ver las llaves asignadas",
+  "Linked Typewriter": "Máquina de escribir enlazada",
+  "Linked Typewriters": "Máquinas de escribir enlazadas",
+  "No keys bound": "No hay llaves asignadas",
+  "Press %s to use it remotely": "Presiona %s para usarlo de forma remota",
+  "Use Remote Typewriter": "Usar máquina de escribir remota"
+ }
+}

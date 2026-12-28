@@ -2,6 +2,8 @@
  "revisadas": {},
  "ia": {
   "Allows strongholds to be slightly destroyed by small noodle caves.": "Permite que los fuertes se vean ligeramente destruidos por pequeñas cuevas sinuosas.",
+  "Enable Structure Ruin": "Activar deterioro de la estructura",
+  "Filled Portal Frame Chance": "Probabilidad de marco de portal lleno",
   "General settings.": "Ajustes generales.",
   "Note that they will remain unaffected by large caverns.": "Ten en cuenta que no se verán afectados por cavernas grandes.",
   "The chance for each End Portal Frame block to spawn already filled with an Eye of Ender.": "La probabilidad de que cada bloque de Marco del portal del End aparezca ya relleno con un Ojo de ender.",

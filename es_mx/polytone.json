@@ -1,8 +1,34 @@
 {
  "revisadas": {},
  "ia": {
+  "All Entities": "Todas las entidades",
+  "Auto Light Colors": "Colores de luz automáticos",
+  "Blocks per frame that light spreads. Higher means faster light updates but costs more GPU.": "Bloques por fotograma que la luz se propaga. Un valor más alto significa actualizaciones de luz más rápidas, pero cuesta más a la GPU.",
+  "Built-in": "Integrado",
+  "Color Picker": "Selector de Color",
+  "Colored Lights": "Luces de color",
+  "Extra low res light area past Light Range. Only tints vanilla light so it's very cheap. 0 to disable": "Área de luz de baja resolución adicional más allá del Rango de luz. Solo tiñe la luz de Vainilla, por lo que es muy económica. 0 para desactivar",
+  "Far Light Range": "Rango de luz extendido",
+  "Generates light colors for modded blocks from their texture colors. Packs can and should still override these for best results": "Genera colores de luz para bloques de mods a partir de sus colores de textura. Los mods pueden y deben sobrescribir estos valores para obtener los mejores resultados",
+  "Height of the light area. Lower this if you want a bigger Light Range": "Altura del área de luz. Reduce este valor si quieres un Rango de luz más grande",
+  "How pack colored lights are rendered. Built-in tints vanilla light. Hybrid also uses Veil for moving lights from entities, items and particles. Veil uses Veil lights for everything": "Cómo se renderizan las luces de color de los mods. El modo integrado tiñe la luz de Vainilla. El modo híbrido también utiliza Veil para mover luces de entidades, objetos y partículas. Veil utiliza luces de Veil para todo",
+  "Hybrid": "Híbrido",
+  "Light Range": "Rango de luz",
+  "Light Range Height": "Altura del rango de luz",
+  "Light Spread": "Propagación de la luz",
+  "Local Player": "Jugador local",
+  "Needs OpenGL %s, this device has %s": "Requiere OpenGL %s, este dispositivo tiene %s",
+  "Off": "Desactivado",
   "Pack has errors. Check logs/polytone.log": "El paquete tiene errores. Revisa logs/polytone.log",
+  "Particles": "Partículas",
+  "Pick": "Seleccionar",
   "Polytone Early Resource Reload failed": "Error en la carga temprana de recursos de Polytone",
-  "Polytone Late Resource Reload failed": "Error en la carga tardía de recursos de Polytone"
+  "Polytone Late Resource Reload failed": "Error en la carga tardía de recursos de Polytone",
+  "Samples light from a few blocks around entities so they don't suddenly change brightness when they move": "Muestrea la luz de varios bloques alrededor de las entidades para que no cambien repentinamente de brillo cuando se mueven",
+  "Shaders": "Sombreadores",
+  "Size in blocks of the colored light area around you. Doubling it uses 4x the VRAM, 128x128 is around 13 MB.": "Tamaño en bloques del área de luz coloreada a tu alrededor. Duplicarlo utiliza 4 veces más VRAM, 128x128 ocupa aproximadamente 13 MB.",
+  "Smooth Entity Light": "Iluminación suave de entidades",
+  "This pack needs OpenGL %s but this device only has %s. Some of its effects won't show. Load it anyway?": "Este paquete requiere OpenGL %s pero este dispositivo solo tiene %s. Algunos de sus efectos no se mostrarán. ¿Cargarlo de todos modos?",
+  "Veil": "Veil"
  }
 }

@@ -1,13 +1,28 @@
 {
  "revisadas": {},
  "ia": {
+  "Chance of Frostbite spawners in dungeons": "Probabilidad de generadores de Congelación en mazmorras",
+  "Chance of frostbite spawner in dungeons, for example 80% means that frostbite spawner will be in place of 80% of all zombie spawners in cold biomes.": "Probabilidad de un generador de congelación en mazmorras, por ejemplo, 80% significa que el generador de congelación estará en lugar del 80% de todos los generadores de zombis en biomas fríos.",
+  "Enable Frostbite spawners in Trial Chambers": "Activar generadores de Congelación en Cámaras de Pruebas",
+  "Enable Frostbite spawners in dungeons": "Activar generadores de Congelación en mazmorras",
+  "Enable Parched spawners in Trial Chambers": "Activar generadores de Parched en Cámaras de Pruebas",
+  "Enable better Frostbite spawns": "Activar mejores spawns de Congelación",
+  "Frostbite": "Congelación",
   "Gelid": "Gelid",
   "Gelid Spawn Egg": "Huevo de invocación de Gelid",
+  "Minimum Y level for Frostbite spawns": "Nivel Y mínimo para spawns de Congelación",
+  "Minimum Y level for frostbite spawns, for example 62 means that frostbite will spawn only above the ocean Y level.": "Nivel Y mínimo para los spawns de congelación, por ejemplo, 62 significa que la congelación solo aparecerá por encima del nivel Y del océano.",
   "Murk": "Murk",
   "Murk Spawn Egg": "Huevo de invocación de Murk",
+  "Spawn chance of Frostbite": "Probabilidad de aparición de Congelación",
+  "Spawn chance of frostbite, for example 80% means that frostbite will spawn in place of 80% of all zombies spawned in cold biomes.": "Probabilidad de aparición de congelación, por ejemplo, 80% significa que la congelación aparecerá en lugar del 80% de todos los zombis que aparecen en biomas fríos.",
   "Thicket": "Thicket",
   "Thicket Spawn Egg": "Huevo de invocación de Thicket",
   "Verdant": "Verdant",
-  "Verdant Spawn Egg": "Huevo de invocación de Verdant"
+  "Verdant Spawn Egg": "Huevo de invocación de Verdant",
+  "When enabled, frostbite can spawn instead of zombie in cold biomes.": "Cuando está activado, la congelación puede aparecer en lugar de la zombi en biomas fríos.",
+  "When enabled, spawners in dungeons in cold biomes can be frostbite spawners instead of zombie spawners.": "Cuando está activado, los generadores en mazmorras en biomas fríos pueden ser generadores de congelación en lugar de generadores de zombis.",
+  "When enabled, spawners in trial chambers can be also frostbite spawners.": "Cuando está habilitado, los generadores en las cámaras de prueba también pueden ser generadores de congelación.",
+  "When enabled, spawners in trial chambers can be also parched spawners.": "Cuando está activado, los generadores en las cámaras de pruebas también pueden ser generadores de parched."
  }
 }

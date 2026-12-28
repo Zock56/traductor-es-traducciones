@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically generate names when a resource pack does not provide one": "Genera automáticamente nombres cuando un paquete de recursos no los proporciona",
+  "Configure": "Configurar",
+  "Could not dump the requested resource, look at your log for details": "No se pudo exportar el recurso solicitado, revisa el registro para más detalles",
+  "Could not reload all resources, look at your log for details": "No se pudieron recargar todos los recursos, revisa el registro para más detalles",
+  "Debug Commands": "Comandos de depuración",
+  "Debug Logs": "Registros de depuración",
+  "Enable the validation layer to automatically detect some types of problems": "Habilita la capa de validación para detectar automáticamente algunos tipos de problemas",
+  "Executed snippet and got: %s": "Se ejecutó el fragmento y se obtuvo: %s",
+  "Failed to load resource packs": "No se pudieron cargar los paquetes de recursos",
+  "Generate Names": "Generar nombres",
+  "IO Logs": "Registros de e/s",
+  "Invalid Identifier": "Identificador inválido",
+  "Invalid value": "Valor inválido",
+  "Log every resource access. WARNING: This WILL result in giant log files!": "Registra cada acceso a los recursos. ¡ADVERTENCIA! Esto generará archivos de registro muy grandes.",
+  "Logs some information useful for debugging packs or the mod itself. (requires restart)": "Registra información útil para depurar paquetes o el propio mod. (requiere reinicio)",
+  "Respackopts": "Respackopts",
+  "Snippet could not be executed: %s": "No se pudo ejecutar el fragmento: %s",
+  "Successfully dumped the resource to %s": "Se exportó correctamente el recurso a %s",
+  "Successfully reloaded resources and data": "Se recargaron correctamente los recursos y los datos",
+  "There is an issue with the resource pack configs. Please take a look at the game log": "Hay un problema con la configuración de los paquetes de recursos. Consulta el registro del juego.",
+  "Validation Layer": "Capa de validación",
+  "Version %s using the respackopts meta version %s": "Versión %s utilizando la versión de metadatos de respackopts %s"
+ }
+}

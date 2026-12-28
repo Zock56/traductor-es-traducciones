@@ -2,7 +2,14 @@
  "revisadas": {},
  "ia": {
   "Choose UI Model source": "Elige la fuente del modelo de interfaz",
+  "Choose file": "Seleccionar archivo",
+  "Configure Hot Reload": "Configurar recarga automática",
+  "Edit as text": "Editar como texto",
+  "Edit with slider": "Editar con control deslizante",
+  "Save": "Guardar",
   "Search...": "Buscar...",
-  "Some changes you made require a restart to apply": "Algunos cambios que realizaste requieren un reinicio para aplicarse"
+  "Sections": "Secciones",
+  "Some changes you made require a restart to apply": "Algunos cambios que realizaste requieren un reinicio para aplicarse",
+  "Unset": "Desactivado"
  }
 }

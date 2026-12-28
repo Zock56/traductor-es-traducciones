@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adjust Boundary": "Ajustar límite",
+  "Close Screen": "Cerrar pantalla",
+  "Confirm Capture": "Confirmar captura",
+  "Ctrl + Scroll to adjust the boundary": "Ctrl + Scroll para ajustar el límite",
+  "Ctrl + Scroll to grow or shrink the bounding": "Ctrl + Scroll para agrandar o reducir el límite",
+  "Ctrl + Scroll to mirror the structure.": "Ctrl + Scroll para reflejar la estructura.",
+  "Ctrl + Scroll to move in the direction you are facing.": "Ctrl + Scroll para mover en la dirección en la que estás mirando.",
+  "Ctrl + Scroll to move up and down.": "Ctrl + Scroll para mover hacia arriba y hacia abajo.",
+  "Ctrl + Scroll to rotate the structure 90 degrees.": "Presiona Ctrl + la barra de desplazamiento para rotar la estructura 90 grados.",
+  "Delete Visual": "Eliminar visualización",
+  "Deletes the visual and closes the GUI.": "Elimina la visualización y cierra la interfaz gráfica.",
+  "Dismisses the management tool and keeps the visual in the world.": "Cierra la herramienta de administración y mantiene la visualización en el mundo.",
+  "Hold %s to focus": "Mantén %s para enfocar",
+  "Mirror": "Reflejar",
+  "Move Horizontal": "Mover horizontalmente",
+  "Move Vertical": "Mover verticalmente",
+  "Place": "Colocar",
+  "Places the structure in the world. (Creative Only)": "Coloca la estructura en el mundo. (Solo modo creativo)",
+  "Print": "Imprimir",
+  "Right Click to set a corner of the bounding box.": "Haz clic derecho para establecer una esquina del cuadro delimitador.",
+  "Right-click to place. Ctrl + Scroll to adjust the maximum placement distance.": "Haz clic derecho para colocar. Ctrl + Scroll para ajustar la distancia máxima de colocación.",
+  "Rotate": "Rotar",
+  "Scroll to cycle": "Usa la barra de desplazamiento para cambiar de opción",
+  "box while looking at it.": "mientras lo miras."
+ }
+}

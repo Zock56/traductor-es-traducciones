@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  " · resources + data": " · recursos + datos",
+  "Always on. Players cannot remove it.": "Siempre activado. Los jugadores no pueden eliminarlo.",
+  "Applied as soon as you click Done.": "Se aplicará tan pronto como hagas clic en Hecho.",
+  "Applied the next time a world loads.": "Se aplicará la próxima vez que se cargue un mundo.",
+  "Blocked": "Bloqueado",
+  "Data Packs": "Paquetes de datos",
+  "Disabled": "Desactivado",
+  "Enabled": "Activado",
+  "Folder: %s/": "Carpeta: %s/",
+  "Forced": "Forzado",
+  "Instance Pack Manager": "Administrador de paquetes de instancia",
+  "Listed but not turned on. Players can add it.": "Listado pero no activado. Los jugadores pueden agregarlo.",
+  "Locked: players cannot change this choice.": "Bloqueado: los jugadores no pueden cambiar esta opción.",
+  "Never loaded, and hidden from the pack screen.": "Nunca se ha cargado y está oculto en la pantalla de paquetes.",
+  "No packs here.": "No hay paquetes aquí.",
+  "Off by default": "Desactivado por defecto",
+  "On by default": "Activado por defecto",
+  "Open Folder": "Abrir carpeta",
+  "Resource Packs": "Paquetes de recursos",
+  "Turned on at first launch. Players can remove it.": "Activado en el primer lanzamiento. Los jugadores pueden eliminarlo.",
+  "Unlocked: players can change this choice in the pack screen.": "Desbloqueado: los jugadores pueden cambiar esta opción en la pantalla de paquetes."
+ }
+}

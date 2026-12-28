@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "atmosphere debug rendering disabled": "renderizado de depuración de Atmosphere desactivado",
+  "atmosphere debug rendering enabled": "renderizado de depuración de Atmosphere activado",
+  "created local weather provider with ID %s": "se creó un proveedor de clima local con el ID %s",
+  "removed local weather provider with ID %s": "se eliminó el proveedor de clima local con el ID %s",
+  "there are %s local weather providers": "hay %s proveedores de clima locales",
+  "there is no local weather provider with ID %s": "no hay ningún proveedor de clima local con el ID %s",
+  "unable to create local weather provider, ID %s is already present": "no se pudo crear un proveedor de clima local, el ID %s ya existe",
+  "unknown weather condition '%s'": "condición climática desconocida '%s'"
+ }
+}

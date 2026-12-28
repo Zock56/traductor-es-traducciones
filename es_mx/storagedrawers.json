@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds %s collecting range": "Añade un rango de recolección de %s",
+  "Collect items around drawers": "Recolecta ítems alrededor de los cajones",
+  "Collects %d stack per %dt": "Recolecta %d pila por %d segundos",
+  "Framed Drawer Controller IO": "Caja de control enmarcada IO",
+  "Gives drawer lowest priority\nCrouch and use to cycle key": "Asigna al cajón la prioridad más baja\nAgeníjate y usa para cambiar de llave",
+  "Hopper Upgrade": "Mejora de tolva",
+  "Hopper-like in-world item collection": "Similar a una tolva, recolecta ítems en el mundo",
+  "Magnet Upgrade (I)": "Mejora de imán (I)",
+  "Magnet Upgrade (II)": "Mejora de imán (II)",
+  "Magnet Upgrade (III)": "Mejora de imán (III)",
+  "Pause Key": "Llave de pausa",
+  "Pauses controller I/O\nand most upgrade actions": "Pausa la entrada/salida del controlador\ny la mayoría de las acciones de las mejoras",
+  "Personal Key (Admin)": "Llave personal (Administrador)",
+  "Personal Key (FTB)": "Llave personal (FTB)",
+  "Protect access from other players\nAllows access to your team": "Protege el acceso de otros jugadores\nPermite el acceso a tu equipo",
+  "Slot Contents": "Contenido del espacio",
+  "Unlocks any drawer locked by another player's personal key": "Desbloquea cualquier cajón bloqueado por la llave personal de otro jugador"
+ }
+}

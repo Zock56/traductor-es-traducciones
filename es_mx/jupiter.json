@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Checking permission...": "Verificando permisos...",
+  "Jupiter cannot process defaulted empty List<Enum> entry": "Jupiter no puede procesar una entrada de Lista vacía por defecto <Enum>.",
+  "Load config files from (Neo)Forge and Forge Config API Port": "Carga los archivos de configuración de (Neo)Forge y Forge Config API Port.",
+  "Not connected to dedicate server.": "No conectado a un servidor dedicado.",
+  "Replace Auto Config screens with Jupiter config screens.": "Reemplaza las pantallas de Auto Config con las pantallas de configuración de Jupiter.",
+  "Whether redirect open config buttons in mod menu to Jupiter": "Determina si los botones de configuración en el menú del mod redirigen a la configuración de Jupiter.",
+  "Widget for %s not found, please contact developers of %s": "No se encontró el widget para %s, por favor contacta a los desarrolladores de %s."
+ }
+}

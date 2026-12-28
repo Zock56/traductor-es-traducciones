@@ -17,6 +17,7 @@
   "Enable Intermediate Particles": "Activar partículas intermedias",
   "Enable Milestone Particles": "Activar partículas de hito",
   "Enable Milestone Sounds": "Activar sonidos de hito",
+  "Failed to synchronize food list! %s": "¡Error al sincronizar la lista de alimentos! %s",
   "Food Book": "Libro de comida",
   "Food list reset!": "¡Lista de comida reiniciada!",
   "Food list synchronized!": "¡Lista de comida sincronizada!",

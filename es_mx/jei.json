@@ -1,5 +1,7 @@
 {
- "revisadas": {},
+ "revisadas": {
+  "SHIFT": "SHIFT"
+ },
  "ia": {
   "%s (Flowing)": "%s (Fluyendo)",
   "%s Recipe Bookmark": "%s Marcador de receta",
@@ -256,7 +258,6 @@
   "Resize the recipe screen, ingredient list, bookmarks, and lookup history by dragging their edges or corners.": "Cambiar el tamaño de la pantalla de recetas, la lista de ingredientes, los marcadores y el historial de búsqueda arrastrando sus bordes o esquinas.",
   "Restore the next search text after going back through search history.": "Restaura el siguiente texto de búsqueda después de retroceder en el historial de búsqueda.",
   "Restore the previous search text.": "Restaura el texto de búsqueda anterior.",
-  "SHIFT": "MAYÚS",
   "Scroll JEI lists smoothly instead of moving one row at a time.": "Desplaza las listas de JEI de forma suave en lugar de mover una fila a la vez.",
   "Scrolling": "Scrolling",
   "Search Aliases:": "Buscar alias:",

@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Belt cogwheel drives must be placed on a flanged cogwheel!": "¡Las transmisiones de engranaje de cinta deben colocarse en un pequeño engranaje con brida!",
+  "Bits n Bobs": "Bits n Bobs",
+  "Cable Girder Strut": "Cable puntal de viga",
+  "Can be used to _encase pipes and shafts_.": "Se puede usar para _encapsular tuberías y ejes_.",
+  "Chain cogwheel drives cannot be placed on this cogwheel!": "¡Las transmisiones de engranaje de cadena no se pueden colocar en este engranaje!",
+  "Cogwheel Chain Carriage": "Carro de engranaje y cadena",
+  "Cogwheel Chain Carriage Contraption": "Artefacto de carro de engranaje y cadena",
+  "Cogwheel chain exceeds maximum node count!": "¡La cadena de engranajes excede el número máximo de nodos!",
+  "Gigantic Cogwheel": "Engranaje gigante",
+  "Gigantic Cogwheel Satellite": "Satélite de engranaje gigante",
+  "Industrial Grating": "Rejilla Industrial",
+  "Industrial Grating Panel": "Panel de rejilla Industrial",
+  "Industrial Iron Encased Cogwheel": "Engranaje de hierro Industrial",
+  "Industrial Iron Encased Flanged Cogwheel": "Engranaje de hierro Industrial (con brida)",
+  "Industrial Iron Encased Large Cogwheel": "Engranaje grande de hierro Industrial",
+  "Industrial Iron Encased Large Flanged Cogwheel": "Rueda dentada grande de hierro Industrial (con brida)",
+  "Industrial Iron Encased Piston Extension Pole": "Pértiga de extensión de pistón de hierro Industrial",
+  "Industrial Iron Encased Shaft": "Eje de hierro Industrial",
+  "Industrial Truss Shaft": "Eje de estructura de metal",
+  "Metal Truss": "Estructura de Metal",
+  "Metal Truss Pipe": "Tubería de estructura de Metal",
+  "No cogwheel chain in range to attach to!": "¡No hay cadena de engranajes al alcance para conectar!",
+  "Not enough materials to complete the chain!": "¡No hay suficientes materiales para completar la cadena!",
+  "Rope cogwheel drives must be placed on a flanged cogwheel!": "¡Las transmisiones de engranaje de cuerda deben colocarse en un pequeño engranaje con brida!",
+  "This wooden cogwheel is being hidden due to Bits 'n' Bobs' config": "Este engranaje de madera se está ocultando debido a la configuración de Bits 'n' Bobs",
+  "Throttle Lever": "Palanca de acelerador"
+ }
+}
