@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s now shows as %s": "%s ahora se muestra como %s",
+  "%s waystones called %s now show as %s": "%s Waystones llamadas %s ahora se muestran como %s",
+  "Andesite": "Andesita",
+  "Blackstone": "Piedra negra",
+  "Deepslate": "Pizarra profunda",
+  "Direct Map": "Mapa directo",
+  "Direct map is off: using a waystone shows the Waystones list.": "El mapa directo está desactivado: usar una piedra Waystone muestra la lista de Waystones.",
+  "Direct map is on: using a waystone opens the map straight away (Esc closes it).": "El mapa directo está activado: usar una piedra Waystone abre el mapa de inmediato (Escape lo cierra).",
+  "Direct map: %s": "Mapa directo: %s",
+  "End Stone": "Piedra del End",
+  "Mossy Andesite": "Andesita musgosa",
+  "Mud Bricks": "Ladrillos de adobe",
+  "No icon called %s. Icons: %s, or reset": "No hay ningún icono llamado %s. Iconos: %s, o reiniciar",
+  "No waystone called %s seen yet. Open a waystone menu once so Telemap learns its name.": "Aún no se ha visto ninguna Waystone llamada %s. Abre un menú de Waystones una vez para que Telemap aprenda su nombre.",
+  "No waystones seen yet. Open a waystone menu once so Telemap learns their names.": "Aún no se han visto Waystones. Abre un menú de Waystones una vez para que Telemap aprenda sus nombres.",
+  "Prismarine": "Prismarina",
+  "Purpur": "Púrpura",
+  "Red Nether Bricks": "Ladrillos del Nether rojos",
+  "Right-click for options": "Clic derecho para opciones",
+  "Sandstone": "Arenisca",
+  "Telemap switched itself off: this version of Waystones is not supported yet. The waystone list works as usual.": "Telemap se ha desactivado solo: esta versión de Waystones aún no es compatible. La lista de Waystones funciona con normalidad.",
+  "Using a waystone opens the Telemap map straight away instead of the Waystones list. Esc closes the whole menu (there is no list behind the map). Turn it off to get the list, with a button that opens the map.": "Usar una piedra vial abre el mapa de Telemap de inmediato en lugar de la lista de piedras viales. Presionar Esc cierra todo el menú (no hay ninguna lista detrás del mapa). Desactívalo para ver la lista, con un botón que abre el mapa.",
+  "Waystone": "Piedra vial",
+  "Waystones seen (%s):": "Waystones vistas (%s):",
+  "off": "desactivado",
+  "on": "activado"
+ }
+}

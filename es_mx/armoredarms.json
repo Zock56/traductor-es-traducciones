@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A fatal error occurred while the rendering component: %1$s was running!//////The mod will be disabled. Details: /exp/": "¡Ocurrió un error fatal mientras se ejecutaba el componente de renderizado: %1$s!//////El mod se desactivará. Detalles: /exp/",
+  "An error occurred while the rendering component: %1$s was running!//////The component will be disabled. Details: /exp/": "¡Ocurrió un error mientras se ejecutaba el componente de renderizado: %1$s!//////El componente se desactivará. Detalles: /exp/",
+  "An error occurred while trying to render! The armor is blacklisted and will not be rendered! Details:": "¡Ocurrió un error al intentar renderizar! ¡La armadura está en la lista negra y no se renderizará! Detalles:",
+  "An error occurred while trying to update! The armor is blacklisted and will not be rendered! Details:": "¡Ocurrió un error al intentar actualizar! ¡La armadura está en la lista negra y no se renderizará! Detalles:",
+  "An exception occurred while the rendering component: %1$s was running.//////Details: /exp/": "Ocurrió una excepción mientras se ejecutaba el componente de renderizado: %1$s.//////Detalles: /exp/",
+  "Armor render layer": "Capa de renderizado de armadura",
+  "Blacklist of armor for rendering": "Lista negra de armaduras para el renderizado",
+  "Component is missing...": "Falta un componente...",
+  "Component:%2$s Class:%1$s": "Componente:%2$s Clase:%1$s",
+  "Default Model Manager": "Gestor de modelos predeterminado",
+  "Disable rendering of arm wear with armor equipped": "Desactivar el renderizado de la capa del brazo con armadura equipada",
+  "Enable rendering arm wear for vanilla armor model": "Activar el renderizado de la capa del brazo para el modelo de armadura vanilla",
+  "Hand render layer": "Capa de renderizado de mano",
+  "List of armors that require arm wear render": "Lista de armaduras que requieren renderizado de la capa del brazo",
+  "Model Manager: %1$s": "Gestor de modelos: %1$s",
+  "Render Pipeline: %1$s": "Pipeline de renderizado: %1$s",
+  "Render layer: %1$s": "Capa de renderizado: %1$s",
+  "Render pipeline for cleanroom": "Pipeline de renderizado para Cleanroom",
+  "Rendering Engine: %1$s": "Motor de renderizado: %1$s",
+  "Rendering engine for cleanroom": "Motor de renderizado para cleanroom",
+  "Rendering engine for forge": "Motor de renderizado para forge",
+  "Rendering pipeline for forge": "Pipeline de renderizado para Forge",
+  "Use check by item": "Usar comprobación por ítem",
+  "Vanilla armor model size": "Tamaño del modelo de armadura vanilla"
+ }
+}

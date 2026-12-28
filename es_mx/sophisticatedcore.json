@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disabled Mod Items": "Ítems de mods desactivados",
+  "List item registry IDs to disable in recipes and hide from creative tabs. Unlisted items stay enabled.\nExample: sophisticatedbackpacks:smelting_upgrade": "Lista los IDs de registro de ítems para desactivar en recetas y ocultar de las pestañas de creativo. Los ítems no listados se mantienen activados.\nEjemplo: sophisticatedbackpacks:smelting_upgrade",
+  "Right-click a compatible storage or craft with one": "Haz clic derecho en un almacenamiento compatible o craftea con uno",
+  "Right-click or craft with an unlinked compatible storage to add it": "Haz clic derecho o craftea con un almacenamiento compatible no vinculado para agregarlo",
+  "Storage is incompatible with this linked storage group": "El almacenamiento es incompatible con este grupo de almacenamiento vinculado"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Back": "Atrás",
+  "Chest": "Cofre",
+  "Compare gear": "Comparar equipo",
+  "Cosmetics": "Cosméticos",
+  "Cosmetics are disabled. You can still reclaim stored items.": "Los cosméticos están desactivados. Aún puedes recuperar los objetos almacenados.",
+  "Cosmetics are enabled on this server.": "Los cosméticos están activados en este servidor.",
+  "Feet": "Pies",
+  "Gear": "Equipo",
+  "Head": "Cabeza",
+  "Legs": "Piernas",
+  "Open Wardrobe": "Abrir armario",
+  "Preview your real gear without changing what other players see.": "Previsualiza tu equipo real sin cambiar lo que ven los demás jugadores.",
+  "Real gear": "Equipo real",
+  "Removed cosmetic items from %s player(s).": "Se eliminaron los objetos cosméticos de %s jugador(es).",
+  "Return to your inventory. Shift-click cosmetic items to reclaim them.": "Regresa a tu inventario. Shift-click ítems cosméticos para recuperarlos.",
+  "Server: Off": "Servidor: Desactivado",
+  "Showing your cosmetic look": "Mostrando tu apariencia cosmética",
+  "Showing your real gear": "Mostrando tu equipo real",
+  "Style": "Estilo",
+  "Style shows this cosmetic item, if present. Gear shows your real armor. Items stay in their slots when disabled.": "Estilo muestra este ítem cosmético, si está presente. Equipo muestra tu armadura real. Los ítems permanecen en sus ranuras cuando está desactivado.",
+  "Style: Off": "Estilo: Desactivado",
+  "Style: On": "Estilo: Activado",
+  "Switch between cosmetic appearance and real equipped gear. Protection and abilities always come from real gear.": "Cambia entre apariencia cosmética y equipo real equipado. La protección y habilidades siempre provienen del equipo real.",
+  "Toggle cosmetic appearance": "Alternar apariencia cosmética",
+  "W": "W",
+  "Wardrobe": "Armario",
+  "Your armor. Your style.": "Tu armadura. Tu estilo.",
+  "Your look": "Tu apariencia"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically processes macerator recipes using fuel or a Battery Upgrade.": "Procesa automáticamente recetas de macerador usando combustible o una Mejora de batería.",
+  "Automatically processes press recipes using fuel or a Battery Upgrade.": "Procesa automáticamente recetas de prensa usando combustible o una Mejora de batería.",
+  "Macerator": "Macerador",
+  "Macerator Upgrade": "Mejora de macerador",
+  "Press": "Prensa",
+  "Press Upgrade": "Mejora de prensa",
+  "Select an output and add fuel below. Uses battery power when fuel runs out (50 FE/t).": "Selecciona un resultado y añade combustible abajo. Utiliza poder de batería cuando el combustible se agota (50 FE/t)."
+ }
+}
