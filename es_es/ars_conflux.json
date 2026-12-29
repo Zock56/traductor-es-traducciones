@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s School Spell Power": "%s de poder con hechizos de escuela",
+  "%s has no Conflux school declaration.": "%s no tiene ninguna declaración de escuela de Conflux.",
+  "%s is cooling down (%s s).": "%s se está enfriando (%s s).",
+  "%s is cooling down.": "%s se está enfriando.",
+  "Confluence Spell Power": "Poder con hechizos de confluencia",
+  "Conflux Cast Time Reduction": "Reducción del tiempo de lanzamiento de Conflux",
+  "Conflux Cooldown Reduction": "Reducción de enfriamiento de Conflux",
+  "Converts the rest of the spell to Ars Elemental's Carian Phalanx around the original caster. Uses the original formation, targeting and five-projectile limit. Split adds projectiles.": "Convierte el resto de la hechicería en la Falange carian de Ars Elemental alrededor del lanzador original. Utiliza la formación original, la selección de objetivos y el límite de cinco proyectiles. División añade proyectiles.",
+  "Converts the rest of the spell to Nearby Allies, centered on the original caster. Area of Effect extends the search radius. Ownership and payment stay with the original caster.": "Convierte el resto de la hechicería en aliados cercanos, centrado en el lanzador original. El área de efecto amplía el radio de búsqueda. La propiedad y el pago se quedan en el lanzador original.",
+  "Decreases the remaining Shocked duration.": "Reduce la duración restante de Conmocionado.",
+  "Increases the original form's search radius.": "Aumenta el radio de búsqueda de la forma original.",
+  "Increases the remaining Shocked duration.": "Aumenta la duración restante de Conmocionado.",
+  "Nearby Allies": "Aliados cercanos",
+  "Not enough resources to pay for this spell.": "No hay suficientes recursos para pagar esta hechicería.",
+  "Only one replacement projectile glyph is allowed per phrase.": "Solo se permite un glifo de reemplazo de proyectil por frase.",
+  "Projectile Replacement": "Reemplazo de proyectil",
+  "Projectile Replacements": "Reemplazos de proyectiles",
+  "Propagate Carian Phalanx": "Propagar falange carian",
+  "Propagate Nearby Allies": "Propagar aliados cercanos",
+  "Reduces mana costs by %s%%.": "Reduce los costes de maná en %s%%.",
+  "Resolve subsequent effects on nearby allies, excluding yourself. AOE increases the radius. Selected allies do not become the caster or payer.": "Resuelve los efectos posteriores en aliados cercanos, excluyéndote a ti. El área de efecto aumenta el radio. Los aliados seleccionados no se convierten en el lanzador ni en el pagador.",
+  "Summons one additional phalanx projectile.": "Invoca un proyectil de falange adicional.",
+  "This spell cannot be cast right now.": "Esta hechicería no se puede lanzar ahora mismo."
+ }
+}
