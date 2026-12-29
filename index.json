@@ -4861,6 +4861,11 @@
    "revisadas": 0,
    "ia": 3
   },
+  "es_es/@patchouli__hedges_bestiary__hedges_bestiary.json": {
+   "hash": "e674e4b159a6593c",
+   "revisadas": 0,
+   "ia": 68
+  },
   "es_es/@patchouli__iceandfire__iceandfire.json": {
    "hash": "6af4c087cea43755",
    "revisadas": 0,
@@ -5706,6 +5711,11 @@
    "revisadas": 0,
    "ia": 6
   },
+  "es_es/cannibalvillages.json": {
+   "hash": "94c516d985f13e0e",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_es/cartographers_compass.json": {
    "hash": "bee3bcf12328d920",
    "revisadas": 0,
@@ -5730,6 +5740,11 @@
    "hash": "c2ac2bfa4b630bf3",
    "revisadas": 0,
    "ia": 32
+  },
+  "es_es/catzilla.json": {
+   "hash": "ee6596975bd4f846",
+   "revisadas": 0,
+   "ia": 17
   },
   "es_es/celestial_artifacts.json": {
    "hash": "fa1d9ba1974dcb99",
@@ -6431,6 +6446,11 @@
    "revisadas": 0,
    "ia": 483
   },
+  "es_es/dungeonstakeover.json": {
+   "hash": "93aa1d07c5de2026",
+   "revisadas": 0,
+   "ia": 90
+  },
   "es_es/dustydecorations.json": {
    "hash": "fb70985768713faf",
    "revisadas": 0,
@@ -6490,6 +6510,16 @@
    "hash": "c2a2e008cd86d161",
    "revisadas": 0,
    "ia": 57
+  },
+  "es_es/ember_and_icicle.json": {
+   "hash": "a778cdf65375f800",
+   "revisadas": 0,
+   "ia": 253
+  },
+  "es_es/ember_and_icicle_gems.json": {
+   "hash": "8cfaf59c4ceed5c8",
+   "revisadas": 0,
+   "ia": 59
   },
   "es_es/emi.json": {
    "hash": "1ed9084fa39a3eb1",
@@ -6851,6 +6881,11 @@
    "revisadas": 0,
    "ia": 13
   },
+  "es_es/fangs_n_claws.json": {
+   "hash": "c77ad3ae0d13164c",
+   "revisadas": 0,
+   "ia": 414
+  },
   "es_es/fantasy_armor.json": {
    "hash": "fd8519a7db08d61a",
    "revisadas": 0,
@@ -7010,6 +7045,11 @@
    "hash": "73e462b8e8fd1957",
    "revisadas": 0,
    "ia": 253
+  },
+  "es_es/frozen_dominion.json": {
+   "hash": "a563c8becbfed31a",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_es/ftbchunks.json": {
    "hash": "5cb09892049e9d2b",
@@ -7276,6 +7316,11 @@
    "revisadas": 0,
    "ia": 50
   },
+  "es_es/hedges_bestiary.json": {
+   "hash": "8d58a2519c5e898a",
+   "revisadas": 0,
+   "ia": 119
+  },
   "es_es/heracles.json": {
    "hash": "65e30a802264e4af",
    "revisadas": 0,
@@ -7320,6 +7365,11 @@
    "hash": "21153f13740ce567",
    "revisadas": 0,
    "ia": 936
+  },
+  "es_es/hyper_n_hieis_shenanigans.json": {
+   "hash": "fd40a95ccfc12cdc",
+   "revisadas": 0,
+   "ia": 758
   },
   "es_es/iceandfire.json": {
    "hash": "9d2d11a7e7353fd7",
@@ -8237,9 +8287,9 @@
    "ia": 1
   },
   "es_es/mythsandlegends.json": {
-   "hash": "bbc2644e6b4d4534",
+   "hash": "467617a666e57edc",
    "revisadas": 0,
-   "ia": 2
+   "ia": 12
   },
   "es_es/naturalist.json": {
    "hash": "c0d46c9623113b68",
@@ -8250,6 +8300,11 @@
    "hash": "2806cf6511c33b8a",
    "revisadas": 0,
    "ia": 13
+  },
+  "es_es/neobackports.json": {
+   "hash": "537c804f414bd31f",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_es/neoforge.json": {
    "hash": "5be52bb295c42867",
@@ -8276,6 +8331,11 @@
    "revisadas": 0,
    "ia": 3
   },
+  "es_es/netherman.json": {
+   "hash": "ea0f0add818bbe1c",
+   "revisadas": 0,
+   "ia": 5
+  },
   "es_es/netherportalfix.json": {
    "hash": "6174ab7f6d2c50af",
    "revisadas": 0,
@@ -8290,6 +8350,11 @@
    "hash": "8a8a5bce06849b5a",
    "revisadas": 0,
    "ia": 106
+  },
+  "es_es/nomendubium.json": {
+   "hash": "152e8bdfba439181",
+   "revisadas": 0,
+   "ia": 159
   },
   "es_es/not_enough_glyphs.json": {
    "hash": "77599265c2c99440",
@@ -8355,6 +8420,11 @@
    "hash": "0d56e20d8fa7bded",
    "revisadas": 0,
    "ia": 11
+  },
+  "es_es/olympusmythology.json": {
+   "hash": "d8756e9ac9d1f8e5",
+   "revisadas": 0,
+   "ia": 159
   },
   "es_es/openpartiesandclaims.json": {
    "hash": "97df581c0594683b",
@@ -8565,6 +8635,11 @@
    "hash": "58949735d4dc5b49",
    "revisadas": 0,
    "ia": 72
+  },
+  "es_es/probablychests.json": {
+   "hash": "1cf320b9fa490cd0",
+   "revisadas": 0,
+   "ia": 103
   },
   "es_es/procedural_dungeons.json": {
    "hash": "ce9388bef1b4d15a",
@@ -8806,6 +8881,11 @@
    "revisadas": 0,
    "ia": 80
   },
+  "es_es/ricks_stuff.json": {
+   "hash": "1d759b2464012c71",
+   "revisadas": 0,
+   "ia": 152
+  },
   "es_es/rightclickharvest.json": {
    "hash": "b2d406185ce0ad3b",
    "revisadas": 0,
@@ -8842,9 +8922,9 @@
    "ia": 119
   },
   "es_es/saintsdragons.json": {
-   "hash": "720bf4a5f740889b",
+   "hash": "50029369924c92d5",
    "revisadas": 0,
-   "ia": 115
+   "ia": 1676
   },
   "es_es/sandworm_mod.json": {
    "hash": "0aafec15bebdde16",
@@ -8867,9 +8947,9 @@
    "ia": 1
   },
   "es_es/scguns.json": {
-   "hash": "5befe4f41f8a1bec",
+   "hash": "7beae1374d04326f",
    "revisadas": 0,
-   "ia": 224
+   "ia": 238
   },
   "es_es/sdrp.json": {
    "hash": "94727b60c5183b01",
@@ -9351,6 +9431,11 @@
    "revisadas": 0,
    "ia": 6852
   },
+  "es_es/the_lost_ones.json": {
+   "hash": "ae1da982456be679",
+   "revisadas": 0,
+   "ia": 14
+  },
   "es_es/thermal.json": {
    "hash": "68573b3388e6d1d8",
    "revisadas": 0,
@@ -9370,6 +9455,11 @@
    "hash": "fdd1c977df431135",
    "revisadas": 0,
    "ia": 14
+  },
+  "es_es/threateningly_mobs.json": {
+   "hash": "ad7cc70f2f3f4057",
+   "revisadas": 0,
+   "ia": 641
   },
   "es_es/tiered.json": {
    "hash": "dae4ebfa97629a2a",
