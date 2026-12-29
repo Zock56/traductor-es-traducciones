@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Configuration for the Chemical Storage Blocks.": "Configuración de los bloques de almacenamiento químico",
+  "Craft a Chemical Storage Disk and put it in your Disk Drive": "Craftea un disco de almacenamiento químico y colócalo en tu disco duro",
+  "Refined Storage - Mekanism Integration Configuration": "Refined Storage - Configuración de la integración con Mekanism",
+  "Stores %s buckets. When empty, use while holding to return the Chemical Storage Part and Machine Casing. Upgradeable to a higher tier by combining with a Chemical Storage Part.": "Almacena %s cubos. Cuando esté vacío, úsalo mientras lo sostienes para devolver la Parte de almacenamiento químico y la Carcasa de la Máquina. Mejorable a un nivel superior combinándolo con una Parte de almacenamiento químico",
+  "Stores %s buckets. When empty, use while holding to return the Chemical Storage Part. Upgradeable to a higher tier by combining with a Chemical Storage Part.": "Almacena %s cubos. Cuando esté vacío, úsalo mientras lo sostienes para devolver la Parte de almacenamiento químico. Mejorable a un nivel superior combinándolo con una Parte de almacenamiento químico",
+  "Stores an infinite amount of buckets.": "Almacena una cantidad infinita de cubos",
+  "The energy used by the 1024B Chemical Storage Block.": "La energía usada por el Bloque de almacenamiento químico de 1024B",
+  "The energy used by the 256B Chemical Storage Block.": "La energía usada por el Bloque de almacenamiento químico de 256B",
+  "The energy used by the 64B Chemical Storage Block.": "La energía usada por el Bloque de almacenamiento químico de 64B",
+  "The energy used by the 8192B Chemical Storage Block.": "La energía usada por el Bloque de almacenamiento químico de 8192B",
+  "The energy used by the Creative Chemical Storage Block.": "La energía usada por el Bloque de almacenamiento químico creativo"
+ }
+}

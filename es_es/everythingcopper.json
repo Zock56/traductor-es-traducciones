@@ -1,0 +1,32 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s chipped their last tooth eating copper while tickling %2$s": "%1$s se desgastó el último diente al comer cobre mientras hacía cosquillas a %2$s",
+  "%1$s chipped their last tooth eating copper...": "%1$s se desgastó el último diente al comer cobre...",
+  "%1$s choked on a copper nug when running from %2$s. Don't eat while running.": "%1$s se atragantó con una pepita de cobre al huir de %2$s. No comas mientras corres.",
+  "%1$s choked on a copper nugget. Don't eat metal kids!": "%1$s se atragantó con una pepita de cobre. ¡No comas metal, niños!",
+  "%1$s was killed by copper poisoning while playing with %2$s": "%1$s fue asesinado por envenenamiento de cobre mientras jugaba con %2$s",
+  "Copper poisoning got the better of %1$s. We should all blame %2$s": "El envenenamiento de cobre superó a %1$s. Todos deberíamos culpar a %2$s",
+  "Eat a copper nugget, it's very good for your health.": "Come una pepita de cobre, es muy buena para tu salud.",
+  "Exposed Copper Minecart with Command Block": "Carrito de cobre expuesto con bloque de comandos",
+  "Flips it's state when receiving a redstone signal.": "Cambia su estado al recibir una señal de redstone.",
+  "Oxidized Copper Minecart with Command Block": "Carrito de cobre oxidado con bloque de comandos",
+  "Summon a Copper Golem. Not for any particular reason other than having way too much copper on hand.": "Invoca un Gólem de cobre. No por ninguna razón en particular, salvo que tengas demasiado cobre a mano.",
+  "Use glowstone dust on it to turn it to full brightness and a redstone torch to turn it on and off by hand.": "Usa polvo de piedra luminosa sobre él para que alcance brillo máximo y una antorcha de redstone para encenderlo y apagarlo manualmente.",
+  "Waxed Exposed Copper Minecart with Command Block": "Carrito de cobre expuesto encerado con bloque de comandos",
+  "Waxed Exposed Copper Minecart with Furnace": "Carrito de cobre expuesto encerado con horno",
+  "Waxed Exposed Copper Minecart with Hopper": "Carrito de cobre expuesto encerado con tolva",
+  "Waxed Exposed Copper Minecart with Spawner": "Carrito de cobre expuesto encerado con generador",
+  "Waxed Oxidized Copper Minecart with Chest": "Carrito de cobre oxidado encerado con cofre",
+  "Waxed Oxidized Copper Minecart with Command Block": "Carrito de cobre oxidado encerado con bloque de comandos",
+  "Waxed Oxidized Copper Minecart with Furnace": "Carrito de cobre oxidado encerado con horno",
+  "Waxed Oxidized Copper Minecart with Hopper": "Carrito de cobre oxidado encerado con tolva",
+  "Waxed Oxidized Copper Minecart with Spawner": "Carrito de cobre oxidado encerado con generador",
+  "Waxed Weathered Copper Minecart with Chest": "Carrito de cobre degradado encerado con cofre",
+  "Waxed Weathered Copper Minecart with Command Block": "Carrito de cobre degradado encerado con bloque de comandos",
+  "Waxed Weathered Copper Minecart with Furnace": "Carrito de cobre degradado encerado con horno",
+  "Waxed Weathered Copper Minecart with Hopper": "Carrito de cobre degradado encerado con tolva",
+  "Waxed Weathered Copper Minecart with Spawner": "Carrito de cobre degradado encerado con generador",
+  "Weathered Copper Minecart with Command Block": "Carrito de cobre degradado con bloque de comandos"
+ }
+}

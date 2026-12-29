@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Augment this glyph with %s to use these recipes.": "Aumenta este glyph con %s para usar estas recetas.",
+  "Cut will try to process items nearby.": "Cut intentará procesar objetos cercanos.",
+  "Flatten will try to process items nearby.": "Flatten intentará procesar objetos cercanos.",
+  "Increases the number of items Cut will process.": "Aumenta el número de objetos que Cut procesará.",
+  "Increases the number of items Flatten will process.": "Aumenta el número de objetos que Flatten procesará.",
+  "Increases the radius in which to look for items to process.": "Aumenta el radio en el que se buscan los objetos a procesar."
+ }
+}

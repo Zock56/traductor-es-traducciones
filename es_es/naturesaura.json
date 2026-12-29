@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "$(aura) is a complicated matter, and creating, collecting and making use of it can be difficult.$(br)The $(item)Book of Natural Aura$() contains all the information one requires to do so.": "$(aura) es un asunto complicado, y crearlo, recolectarlo y utilizarlo puede ser difícil.$(br)El $(item)Libro de Natural Aura$() contiene toda la información necesaria para hacerlo.",
+  "/naaura store|drain <amount> [range] OR /naaura reset <range>": "/naaura store|drain <amount> [range] O /naaura reset <range>",
+  "Be in an area with enough Aura to cause positive imbalance effects": "Estate en una zona con suficiente aura como para provocar efectos de desequilibrio positivo",
+  "Collect Aura using a Bottle and Cork in the End": "Recolecta aura usando una Botella y corcho en El End",
+  "Collect Aura using a Bottle and Cork in the Nether": "Recolecta aura usando una Botella y corcho en el Nether",
+  "Collect Aura using a Bottle and Cork in the Overworld": "Recolecta aura usando una Botella y corcho en el mundo principal",
+  "Craft a full set of Soulstrider's tools and armor": "Crea un conjunto completo de herramientas y armadura del caminante de almas",
+  "Create a Conversion Catalyst for easy material conversion": "Crea un catalizador de conversión para convertir materiales fácilmente",
+  "Create a Mystical Magnifier to see the range of your devices": "Crea una Lupa mística para ver el alcance de tus dispositivos",
+  "Create a Natural Altar using the Ritual of the Forest": "Crea un Altar natural usando el ritual del bosque",
+  "Create a Wooden Stand for the Ritual of the Forest": "Crea un soporte de madera para el ritual del bosque",
+  "Create an Aura Cache to store Aura in your inventory": "Crea una Caché de aura para almacenar aura en tu inventario",
+  "Create an Environmental Eye to see the Aura in the area": "Crea un Ojo ambiental para ver el aura de la zona",
+  "Create an Environmental Ocular to see Aura imbalance effects": "Crea un Ocular ambiental para ver los efectos de desequilibrio de aura",
+  "Create an Extraneous Firestarter to heat your furnace": "Crea un Iniciador de fuego externo para calentar tu horno",
+  "Create an Imperceptible Builder to place blocks for you": "Crea un Constructor imperceptible para colocar bloques por ti",
+  "Create an Ingot of the Skies using the Offering to the Gods": "Crea un Lingote de los cielos usando la ofrenda a los dioses",
+  "Create an Offering Table for the Offering to the Gods": "Crea una mesa de ofrendas para la ofrenda a los dioses",
+  "Drain enough Aura to cause negative imbalance effects": "Drena suficiente aura como the provocar efectos de desequilibrio negativo",
+  "Kill the Ender Dragon to make a Rose of Oblivion grow": "Mata al Enderdragón para hacer crecer una Rosa de oblivión",
+  "The distance seems too great...": "La distancia parece demasiado grande...",
+  "This seems to be the position from your notes...": "Esta parece ser la posición de tus notas...",
+  "Use the Natural Altar to create Infused Iron": "Usa el Altar natural para crear hierro infusionado",
+  "You lose focus of all magnifications...": "Pierdes la concentración en todas las ampliaciones...",
+  "You lose focus of the magnification...": "Pierdes la concentración en la ampliación...",
+  "You take note of the magnification...": "Tomas nota de la ampliación...",
+  "Your notes seem out of date...": "Tus notas parecen estar desactualizadas...",
+  "Your pet %s was in distress and has been sent home.": "Tu mascota %s estaba en peligro y ha sido enviada a casa."
+ }
+}

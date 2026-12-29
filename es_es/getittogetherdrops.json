@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Set to true if you want dropped items to also check above and below them, set to false if not (\"false\" is vanilla behavior).": "Establece a true si quieres que los objetos caídos también revisen arriba y abajo, establece a false si no (\"false\" es el comportamiento de Vainilla).",
+  "The radius (in blocks) that dropped items should check around them for other dropped items to combine with (\"0.5\" is vanilla behavior).": "El radio (en bloques) que los objetos caídos deben comprobar alrededor de ellos para combinarse con otros objetos caídos (\"0.5\" es el comportamiento de Vainilla)."
+ }
+}

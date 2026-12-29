@@ -43,6 +43,8 @@
   "Toggles the output signal|every time it receives|an input signal": "Alterna la señal de salida|cada vez que recibe|una señal de entrada",
   "Use colored Connectors for Controllers and Routing Connectors for the routing network.": "Usa conectores coloreados para controladores y conectores de enrutamiento para la red de enrutamiento.",
   "Use this item on a connector to upgrade it!": "¡Usa este objeto sobre un conector para actualizarlo!",
+  "With this block you can connect multiple channels (controllers)": "Con este bloque puedes conectar múltiples canales (controladores)",
+  "With this block you can connect multiple channels remotely. Connect this to a normal router using a router cable": "Con este bloque puedes conectar múltiples canales de forma remota. Conéctalo a un enrutador normal usando un cable de enrutador",
   "Yellow Network Cable": "Cable de red amarillo"
  }
 }

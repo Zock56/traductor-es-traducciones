@@ -1,11 +1,13 @@
 {
  "revisadas": {},
  "ia": {
+  "**You need OP permission to use it in multiplayer server for preventing abuse.**": "**Necesitas permisos de operador para usarlo en un servidor multijugador para evitar abusos.**",
   "Blue cube: Normal ME devices, they have enough channel and can pass 8 channels.": "Cubo azul: Dispositivos ME normales, tienen suficientes canales y pueden pasar 8 canales.",
   "Blue link: This link can hold 8 channels at most.": "Enlace azul: Este enlace puede contener como máximo 8 canales.",
   "Click any block, cable or device that connect to the ME network, you will see every device's status and how they connect  to each other.": "Haz clic en cualquier bloque, cable o dispositivo que se conecte a la red ME, verás el estado de cada dispositivo y cómo se conectan entre sí.",
   "Different colors and shapes stand for different status.": "Los diferentes colores y formas representan diferentes estados.",
   "Full: Display all network status.": "Full: Mostrar todo el estado de la red.",
+  "Generally speaking, most blocks' tick rate should be lower than 100 μs/tick, otherwise they may cause the lag.": "Por lo general, la tasa de ticks de la mayoría de los bloques debería ser inferior a 100 μs/tick; de lo contrario, podrían causar lag.",
   "Have you ever suffered from finding out which device in your ME network is offline? Or just want to see how your network is working? Here is the ME Network Analyser!": "¿Alguna vez has sufrido al descubrir qué dispositivo de tu red ME está fuera de línea? ¿O solo quieres ver cómo funciona tu red? Aquí tienes el Analizador de Red ME!",
   "Links: Only display link status.": "Enlaces: Mostrar solo el estado de los enlaces.",
   "ME Network Analyser has 5 modes.": "El Analizador de Red ME tiene 5 modos.",
@@ -16,9 +18,15 @@
   "P2P: Only display ME P2P links.": "P2P: Mostrar solo enlaces ME P2P.",
   "Pink link: It is a ME P2P link.": "Enlace rosa: Es un enlace ME P2P.",
   "Red cube: Offline ME devices, they don't enough channel.": "Cubo rojo: Dispositivos ME fuera de línea, no tienen suficientes canales.",
+  "Some AE devices will do their job during the game tick. ME Tick Profiler can measure the time (μs/tick) they need to complete  their work and visualize the numbers in-world, which helps you find out who takes the longest time.": "Algunos dispositivos de AE realizan su trabajo durante el tick del juego. El Perfilador de ticks ME puede medir el tiempo (μs/tick) que necesitan para completar su trabajo y visualizar los números en el mundo, lo que te ayuda a descubrir cuál tarda más tiempo.",
+  "Sometimes your game may become laggy when you have really huge ME network, but it is kinda hard to troubleshoot the lagging source from the network. Now, you can find out what is laggy easily with ME Tick Profiler.": "A veces, el juego puede volverse lento cuando tienes una red ME realmente enorme, pero es difícil solucionar el origen del lag en la red. Ahora, puedes averiguar qué causa el lag fácilmente con el Perfilador de ticks ME.",
+  "The color stands for lagginess of the block. The redder, the laggier.": "El color representa el lag del bloque. Cuanto más rojo, más lag provoca.",
+  "The green dot stands for display the blocks within the corresponding tick rate range. Click the dot to enable/disable the display.": "El punto verde representa la visualización de los bloques dentro del rango de tasa de ticks correspondiente. Haz clic en el punto para activar o desactivar la visualización.",
+  "The number stands for the tick rate of this block. Your game will become laggy if TPS(ticks per second) is lower than 20. In other words, game tick rate should always lower than 50000 μs/tick.": "El número representa la tasa de ticks de este bloque. Tu juego se volverá lento si los TPS (ticks por segundo) son inferiores a 20. En otras palabras, la tasa de ticks del juego siempre debería ser inferior a 50000 μs/tick.",
   "Yellow cube: Dense ME devices, they have enough channel and can pass 32 channels.": "Cubo amarillo: Dispositivos ME densos, tienen suficientes canales y pueden pasar 32 canales.",
   "Yellow link: This link can hold 32 channels at most.": "Enlace amarillo: Este enlace puede contener como máximo 32 canales.",
   "You also can change node or link color.": "También puedes cambiar el color de los nodos o enlaces.",
-  "You can change the analysis mode and colors in Config GUI.": "Puedes cambiar el modo de análisis y los colores en la GUI de Configuración."
+  "You can change the analysis mode and colors in Config GUI.": "Puedes cambiar el modo de análisis y los colores en la GUI de Configuración.",
+  "You can control the in-world display of different tick rates in Config GUI.": "Puedes controlar la visualización en el mundo de las diferentes tasas de ticks en la interfaz de configuración."
  }
 }

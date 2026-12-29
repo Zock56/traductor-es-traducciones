@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Profile cancelled.": "Perfil cancelado.",
+  "Profile finished.": "Perfil finalizado.",
+  "Run profile for %s seconds.": "Ejecutar perfil durante %s segundos.",
+  "You don't have any running profile jobs.": "No tienes ningún trabajo de perfil en ejecución.",
+  "You don't have permissions to profile in this server.": "No tienes permisos para perfilar en este servidor.",
+  "You have sent the profile request, Please wait it done.": "Has enviado la solicitud de perfil, espera a que termine."
+ }
+}

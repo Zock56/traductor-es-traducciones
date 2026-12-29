@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allows to mine with a larger mining radius": "Permite minar con un radio de minería mayor",
+  "Applies the silk touch enchant to the Mining Gadget": "Aplica el encantamiento de toque de seda a la herramienta de minería",
+  "Controls how often a freeze particle is spawned\nby default it is one particle every tick, to reduce\nthe amount of particles add more delay": "Controla la frecuencia con la que se genera una partícula de congelamiento\npor defecto es una partícula por tic, para reducir\nla cantidad de partículas añade más retardo",
+  "Deconstructs blocks right into your inventory": "Desmorona bloques directamente en tu inventario",
+  "Freezes water and stops lava in it's place!": "¡Congela el agua y detiene la lava en su sitio!",
+  "Places torches whenever the surroundings light level is lower than 8": "Coloca antorchas siempre que el nivel de luz del entorno sea inferior a 8",
+  "Shift click to insert from your slots\nor drop upgrade onto this screen.\n\nClick upgrade to remove.": "Mayús + clic para insertar desde tus espacios\no suelta la mejora en esta pantalla.\n\nHaz clic en la mejora para quitarla."
+ }
+}

@@ -1,8 +1,11 @@
 {
  "revisadas": {},
  "ia": {
+  "Backup creation failed early, some files may not be backed up - please check your log file for more information to prevent data loss": "La creación de la copia de seguridad ha fallado al principio, es posible que algunos archivos no se hayan respaldado; consulta tu archivo de registro para obtener más información y evitar la pérdida de datos",
+  "Backup failed (deleting unfinished file) - please check your log file for more information": "La copia de seguridad ha fallado (eliminando archivo sin terminar); consulta tu archivo de registro para obtener más información",
   "Backup started...": "¡Inicio de la copia de seguridad…",
   "Merging backups completed successfully": "Fusión de copias de seguridad completada con éxito",
+  "Merging backups completed successfully at %s": "La fusión de copias de seguridad ha finalizado correctamente a las %s",
   "Not enough space on disk to create backup. Aborted!": "No hay suficiente espacio en el disco para crear la copia de seguridad. ¡Abortado!",
   "Not only modified files are being backed up, please check your configuration file": "No se están respaldando solo archivos modificados, comprueba tu archivo de configuración"
  }

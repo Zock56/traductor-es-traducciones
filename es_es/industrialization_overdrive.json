@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "- Press %s + %s on a MI multiblock to automatically build it.": "- Pulsa %s + %s sobre un multibloque MI para construirlo automáticamente.",
+  "- Requires parts to be in your inventory or a linked ME system.": "- Requiere piezas en tu inventario o en un sistema ME enlazado.",
+  "- Requires parts to be in your inventory.": "- Requiere piezas en tu inventario.",
+  "Batch size and cost is determined by coil used.": "El tamaño del lote y el coste se determinan por la bobina usada.",
+  "Batch size is determined by the amount of machines provided to it.": "El tamaño del lote se determina por la cantidad de máquinas proporcionadas.",
+  "Can run recipes of any electric crafting multiblock provided to it in batches.": "Puede ejecutar recetas de cualquier multibloque de fabricación eléctrica proporcionado en lotes.",
+  "Insert electric crafting multiblocks to run in parallel.": "Inserta multibloques de fabricación eléctrica para ejecutarlos en paralelo.",
+  "Linked to an ME system at %s.": "Enlazado a un sistema ME en %s.",
+  "Mode changed to %s.": "Modo cambiado a %s.",
+  "Multiblock dismantled.": "Multibloque desmantelado.",
+  "No template stored in terminal.": "No hay plantilla almacenada en el terminal.",
+  "Not linked to an ME system.": "No enlazado a un sistema ME.",
+  "Runs Pyrolyse Oven in batches of up to %d at %s the EU cost.": "Ejecuta el Horno de pirólisis en lotes de hasta %d a %s del coste de EU.",
+  "Runs at %s the EU cost.": "Funciona a %s del coste de EU.",
+  "Speed changed to %d.": "Velocidad cambiada a %d."
+ }
+}

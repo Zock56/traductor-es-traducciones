@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "- Piglins are afraid of soul fire. (torch does not work)": "- Los piglins temen al fuego de almas. (la antorcha no funciona)",
+  "- Supports redstone signals.": "- Soporta señales de redstone.",
+  "- §9Left hand hold:§r The object you placed is automatically applied.": "- §9Sostener con la mano izquierda:§r El objeto que colocaste se aplica automáticamente.",
+  "- §9Right click:§r Change to soul fire.": "- §9Clic derecho:§r Cambiar a fuego de almas.",
+  "- §9Right click:§r Ignition.": "- §9Clic derecho:§r Encendido.",
+  "- §9Sneaking:§r Placed without fire, reject signals.": "- §9Agachado:§r Colocado sin fuego, rechaza señales.",
+  "§7Press <§3Shift§r§7> for info.": "§7Pulsa <§3Shift§r§7> para más información."
+ }
+}

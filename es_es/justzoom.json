@@ -1,6 +1,33 @@
 {
  "revisadas": {},
  "ia": {
-  "Just Zoom": "Just Zoom"
+  "Allow Zoom in Mirrored View: %s": "Permitir zoom en vista espejo: %s",
+  "Base Zoom Factor:": "Factor de zoom base:",
+  "Bottom Left": "Abajo a la izquierda",
+  "Bottom Right": "Abajo a la derecha",
+  "Disabled": "Desactivado",
+  "Enabled": "Activado",
+  "Hide Arms: %s": "Ocultar brazos: %s",
+  "How much the FOV modifier should change when scrolling.\nA bigger value means less smooth zooming.": "Cuánto debe cambiar el modificador de FOV al desplazarse.\nUn valor mayor significa un zoom menos suave.",
+  "If enabled, the player's arms will be invisible while zooming.": "Si está activado, los brazos del jugador serán invisibles mientras haces zoom.",
+  "If enabled, the zoom factor will be reset to the base value when you start zooming,\ninstead of continuing from the last zoom level.": "Si está activado, el factor de zoom se restablecerá al valor base al comenzar a hacer zoom,\nen lugar de continuar desde el último nivel de zoom.",
+  "If enabled, zooming will be possible in the mirrored view (when you see yourself).": "Si está activado, será posible hacer zoom en la vista espejo (cuando te ves a ti mismo).",
+  "If the FOV should change smoothly when zooming in/out.": "Si el FOV debe cambiar suavemente al acercar o alejar.",
+  "If the camera should move smoothly (cinematic) when zooming.": "Si la cámara debe moverse suavemente (cinemático) al hacer zoom.",
+  "If the mouse sensitivity should adjust itself to the zoomed view,\nso it feels normal and not too fast when moving the mouse while zooming.": "Si la sensibilidad del ratón debe ajustarse a la vista ampliada,\npara que se sienta normal y no demasiado rápida al mover el ratón mientras haces zoom.",
+  "Just Zoom": "Just Zoom",
+  "Just Zoom Options": "Opciones de Just Zoom",
+  "Normalize Mouse Sensitivity: %s": "Normalizar sensibilidad del ratón: %s",
+  "Options Button Position: %s": "Posición del botón de opciones: %s",
+  "Reset Zoom Factor: %s": "Restablecer factor de zoom: %s",
+  "Smooth Camera Movement: %s": "Movimiento suave de cámara: %s",
+  "Smooth Zooming: %s": "Zoom suave: %s",
+  "The FOV modifier the mod should start with when zooming.\nThis should be a floating point value between 0.0 and 1.0.\nA smaller value means a more zoomed view.": "El modificador de FOV con el que el mod debe comenzar al hacer zoom.\nDebe ser un valor de punto flotante entre 0.0 y 1.0.\nUn valor más bajo significa una vista más acercada.",
+  "The corner of the Pause screen where the Just Zoom options button should appear.\n\nYou can completely hide the button in Just Zoom's config.txt file.": "La esquina de la pantalla de pausa donde debe aparecer el botón de opciones de Just Zoom.\n\nPuedes ocultar completamente el botón en el archivo config.txt de Just Zoom.",
+  "Top Left": "Arriba a la izquierda",
+  "Top Right": "Arriba a la derecha",
+  "Zoom": "Zoom",
+  "Zoom-In Modifier Change Per Scroll:": "Cambio del modificador de acercamiento por desplazamiento:",
+  "Zoom-Out Modifier Change Per Scroll:": "Cambio del modificador de alejamiento por desplazamiento:"
  }
 }

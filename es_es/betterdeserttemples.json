@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Slay the Pharaoh and free the Temple from his curse": "Aplasta al Faraón y libera el templo de su maldición",
+  "Somewhere deep in the desert...": "En algún lugar profundo del desierto...",
+  "Use /locate structure betterdeserttemples:desert_temple instead!": "Usa /locate structure betterdeserttemples:desert_temple en su lugar!",
+  "Whether or not mining fatigue is applied to players in the temple": "Si se aplica o no la fatiga minera a los jugadores en el templo",
+  "Whether or not vanilla desert pyramids should be disabled.": "Si se desactivan o no las pirámides de desierto de Vainilla",
+  "if it has not yet been cleared.": "si aún no se ha limpiado."
+ }
+}
