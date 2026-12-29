@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Book debug off": "Depuración de libros desactivada",
+  "Book debug on": "Depuración de libros activada",
+  "There is no book called %s": "No hay ningún libro llamado %s"
+ }
+}
