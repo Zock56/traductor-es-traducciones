@@ -20,10 +20,23 @@ class Aportes(Repo):
         self.assertEqual([], r.motivos)
         self.assertEqual({"es_ar/ae2.json": {"Copper Wire": ("ia", "Cable de cobre")}}, r.nuevos)
 
-    def test_cambiar_borrar_o_pasar_a_revisada_frena(self):
-        self.frenado(self.aporte({"Gear": "Otra cosa"}), "Cambia 1")
+    def test_cambiar_o_pasar_a_revisada_no_entra_ni_frena(self):
+        r = self.aporte({"Gear": "Otra cosa", "Copper Wire": "Cable de cobre"})
+        self.assertEqual([], r.motivos)
+        self.assertEqual(1, r.cambiados)
+        self.assertEqual({"es_ar/ae2.json": {"Copper Wire": ("ia", "Cable de cobre")}}, r.nuevos)
+        self.assertIn("queda la que estaba", R.comentario(r, True))
+        self.assertNotIn("@", R.comentario(r, True))
         self.escribir("es_ar/ae2.json", {"revisadas": {"Drive": "Unidad", "Gear": "Engranaje"}, "ia": {"Iron Plate": "Placa de hierro"}})
-        self.frenado(R.revisar("main", self.guardar()), "Cambia 1")
+        r = R.revisar("main", self.guardar())
+        self.assertEqual(1, r.cambiados)
+        self.frenado(r, "No suma nada nuevo")
+
+    def test_lo_que_frena_avisa_al_dueno(self):
+        r = self.aporte({"Hi": "sos un pelotudo"})
+        self.assertIn(f"@{R.DUENO}", R.comentario(r, True))
+
+    def test_borrar_frena(self):
         self.escribir("es_ar/ae2.json", {"revisadas": {}, "ia": BASE["ia"]})
         self.frenado(R.revisar("main", self.guardar()), "Borra 1")
         self.git("rm", "-q", "es_ar/ae2.json")
@@ -57,10 +70,11 @@ class Aportes(Repo):
     def test_sin_falsas_alarmas(self):
         r = self.aporte({"Shub Niggurath Familiar": "Familiar Shub Niggurath", "Go to https://a.com/x/ now": "Andá a https://a.com/x.",
                          "to $(l:https://p.com)p.com/$$(li)You": "a $(l:https://p.com)p.com/$. $(li)Vos", "Ender Lead": "Rienda de ender",
-                         "Wither effect": "Efecto de descomposición"})
+                         "Wither effect": "Efecto de descomposición",
+                         "Leave out the http:// or https:// part": "Si omites la parte http:// o https://, se usa http://"})
         self.assertEqual([], r.motivos)
         self.assertEqual({}, r.descartados)
-        self.assertEqual(5, r.total)
+        self.assertEqual(6, r.total)
 
     def test_errores_conocidos_se_sacan_y_el_resto_entra(self):
         r = self.aporte({"Molten Lead": "Soga fundida", "Sulfur Ore": "Mena de azufre", "Kill the Wither": "Mata al Descomposición",

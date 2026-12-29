@@ -30,6 +30,7 @@ MAX_ARCHIVOS = 3000
 MAX_TEXTOS = 300_000
 MARCA = "<!-- robot-aportes -->"
 ROBOT = "github-actions[bot]"
+DUENO = "luchomart"  # se lo menciona cuando un aporte queda para revisar: GitHub le manda mail y aviso al celu
 
 URL = re.compile(r"(?:https?://|www\.)[^\s)\]\"'<>\\§]+"
                  r"|\b[\w-]+\.(?:gg|com|net|org|io|me|xyz|ru|tk|link)\b[^\s)\]\"'<>\\§]*", re.I)
@@ -103,7 +104,7 @@ def leer(commit: str, ruta: str) -> dict:
 
 def links(texto: str) -> set:
     """Sin https:// ni puntuación al final. Se corta en «$»: ahí sigue un código de Patchouli pegado, como $(li)."""
-    return {re.sub(r"^https?://|^www\.|[/.,;:!?*]+$", "", u.lower().split("$")[0]) for u in URL.findall(texto)}
+    return {re.sub(r"^https?://|^www\.|[/.,;:!?*]+$", "", u.lower().split("$")[0]) for u in URL.findall(texto)} - {""}
 
 
 def frena(en: str, es: str):
@@ -146,6 +147,7 @@ class Revision:
         self.nuevos = {}  # ruta → {inglés: (sección, español)}
         self.descartados = {}  # motivo → [(ruta, inglés, español)]
         self.ya_estaban = 0
+        self.cambiados = 0  # textos que ya estaban y el aporte traduce distinto: queda el que estaba
 
     @property
     def total(self):
@@ -175,7 +177,7 @@ def revisar(main: str, sha: str) -> Revision:
         r.motivo(f"Toca demasiados archivos ({len(cambios)})")
         return r
 
-    frenos, cambiados, borrados, rotos = {}, [], [], []
+    frenos, borrados, rotos = {}, [], []
     largos = sin_espanol = 0
     for estado, ruta in cambios:
         if not valida(ruta):
@@ -193,7 +195,7 @@ def revisar(main: str, sha: str) -> Revision:
         for en, (seccion, es) in aporte.items():
             if en in antes:
                 if antes[en] != (seccion, es):
-                    cambiados.append(f"{ruta}: {antes[en][1]} → {es}")
+                    r.cambiados += 1
                 continue
             if en in ahora:  # lo sumó otro aporte mientras tanto: queda el que estaba
                 r.ya_estaban += 1
@@ -215,8 +217,6 @@ def revisar(main: str, sha: str) -> Revision:
         r.motivo("Hay archivos mal formados", rotos)
     if borrados:
         r.motivo(f"Borra {len(borrados)} textos o archivos que ya estaban", borrados)
-    if cambiados:
-        r.motivo(f"Cambia {len(cambiados)} textos que ya estaban", cambiados)
     for motivo, ej in frenos.items():
         r.motivo(f"{len(ej)} {'texto' if len(ej) == 1 else 'textos'} con {motivo}", ej)
     afuera = sum(len(x) for x in r.descartados.values())
@@ -261,9 +261,14 @@ def comentario(r: Revision, aceptar: bool) -> str:
                    "El robot está en modo prueba, así que falta que una persona lo acepte. ¡Gracias por el aporte!")
     if r.ya_estaban:
         out.append(f"\nOtros {miles(r.ya_estaban)} textos ya estaban en el repo: queda la traducción que estaba.")
+    if r.cambiados:
+        out.append(f"\n{miles(r.cambiados)} {'texto cambia' if r.cambiados == 1 else 'textos cambian'} una traducción que ya estaba: "
+                   "queda la que estaba (para corregir una, abrí un pull request aparte).")
     if r.descartados:
         out.append("\nTextos que quedan afuera por errores conocidos:")
         out += [f"- {miles(len(x))}: {m} (ej.: {codigo(x[0])})" for m, x in r.descartados.items()]
+    if r.motivos:
+        out.append(f"\nAviso a @{DUENO}.")
     out.append("\n<sub>Revisión automática con reglas fijas: mira el formato, no la calidad de cada traducción.</sub>")
     return "\n".join(out)
 
