@@ -8,10 +8,15 @@
   "Este bloco apenas permite que entidades, itens, criaturas, jogadores, ... se movam em uma determinada direção": "Este bloque solo permite que entidades, objetos, criaturas, jugadores, ... se muevan en una dirección determinada",
   "Este bloco atrai entidades, itens, criaturas, jogadores, ... de uma distância igual à força do sinal de redstone que recebe": "Este bloque atrae entidades, objetos, criaturas, jugadores, ... a una distancia igual a la fuerza de la señal de redstone que recibe",
   "Este bloco empurra entidades, itens, criaturas, jogadores, ... de uma distância igual à força do sinal de redstone que recebe": "Este bloque empuja entidades, objetos, criaturas, jugadores, ... a una distancia igual a la fuerza de la señal de redstone que recibe",
+  "If you were these boots the Attractor, Pusher and One Way will have no effect on you": "Si fueras estas botas, el Atractor, Empujador y Unidireccional no tendrán efecto sobre ti",
   "Isso força entidades, itens, criaturas, jogadores, ... a se moverem em uma determinada direção": "Esto obliga a entidades, objetos, criaturas, jugadores, ... a moverse en una dirección determinada",
   "Parede de Sentido Único": "Pared de sentido único",
   "Restrições": "Restricciones",
   "Se você usar estas botas, o Atrator, Empurrador e Sentido Único não terão efeito sobre você": "Si usas estas botas, el Atractor, Expulsor y Sentido único no tendrán efecto sobre ti",
-  "Sentido Único": "Sentido único"
+  "Sentido Único": "Sentido único",
+  "This block attracts entities, items, mobs, players, ... from a distance equal to the redstone signal strength it receives": "Este bloque atrae a entidades, objetos, criaturas, jugadores, ... desde una distancia igual a la fuerza de señal de redstone que recibe",
+  "This block only allows entities, items, mobs, players, ... to move in a certain direction": "Este bloque solo permite a entidades, objetos, criaturas, jugadores, ... moverse en una dirección determinada",
+  "This block pushes entities, items, mobs, players, ... from a distance equal to the redstone signal strength it receives": "Este bloque empuja a entidades, objetos, criaturas, jugadores, ... desde una distancia igual a la fuerza de señal de redstone que recibe",
+  "This forces entities, items, mobs, players, ... to move in a certain direction": "Esto obliga a entidades, objetos, criaturas, jugadores, ... a moverse en una dirección determinada"
  }
 }

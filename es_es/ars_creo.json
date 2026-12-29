@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Ars Creo enables special contraption behaviors for blocks from Ars Nouveau, including Spell Turrets and Source Jars. Basic Spell Turret - Fires a spell on contraption when interacted. Timer Turret - Fires a spell on its interval. Enchanted Spell Turret - Fires a spell every new block visited. Source Jar - Can be consumed by turrets on a contraption.": "Ars Creo habilita comportamientos especiales de artefactos animados para bloques de Ars Nouveau, incluidos las torretas de hechizos y los frascos de fuente. Torreta básica de hechizos – dispara un hechizo al artefacto cuando se interactúa. Torreta temporizador – dispara un hechizo en su intervalo. Torreta de Hechizos encantada – dispara un hechizo cada nuevo bloque visitado. Frasco de fuente – puede ser consumido por torretas en un artefacto.",
+  "Generates rotational force for Create. Placing a gold block in front of the wheel will increase the RPM.": "Genera fuerza rotacional para Create. Colocar un bloque de oro delante de la rueda aumentará las RPM.",
+  "No Spell set.": "No se ha establecido hechizo.",
+  "Potions can be stored into and transferred between a Create fluid tank using pipes and a tank.": "Las pociones se pueden almacenar y transferir entre un depósito de fluidos de Create usando tuberías y un tanque.",
+  "The display link can be attached to a Source Jar to display the amount of source in a jar, or to a spell turret to display the current spell onto a Display Board.": "El enlace de visualización puede conectarse a un frasco de fuente para mostrar la cantidad de fuente en un frasco, o a una torreta de hechizos para mostrar el hechizo actual en una pantalla de visualización."
+ }
+}

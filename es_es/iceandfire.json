@@ -32,6 +32,7 @@
   "Dragon Scale Protection": "Protección de escama de dragón",
   "Dragon Scale Toughness": "Dureza de escama de dragón",
   "Dragon camera distance: %s blocks": "Distancia de la cámara del dragón: %s bloques",
+  "Dragon need to see this block to power the forge": "El dragón necesita ver este bloque para alimentar la forja",
   "Dragonsteel Breath Reduction": "Reducción de aliento de acero de dragón",
   "Dreadland not complete yet. Please do not report contents loss bugs!": "Dreadland aún no está completo. ¡Por favor, no informes de errores de pérdida de contenido!",
   "Experience orbs sound louder near living wild dragons": "Los orbes de experiencia suenan más fuerte cerca de dragones salvajes vivos",
@@ -43,6 +44,7 @@
   "Forced Glide Angle": "Ángulo de planeo forzado",
   "Full volume radius": "Radio de volumen completo",
   "Generate Temple": "Generar templo",
+  "Get the location of the nearest wild living dragon in 500 blocks (Creative Mode Only)": "Obtén la ubicación del dragón salvaje vivo más cercano en 500 bloques (Solo modo creativo)",
   "Glide Enter Stamina": "Resistencia al iniciar planeo",
   "Happy Ghast flight controls": "Controles de vuelo del Ghast feliz",
   "Harp notes grow louder near wild dragons, including corpses": "Las notas de arpa suenan más fuerte cerca de dragones salvajes, incluyendo cadáveres",
@@ -81,10 +83,13 @@
   "The unofficial Fabric version of Ice And Fire.\nDragons and other mythological creatures in minecraft.": "La versión no oficial de Fabric de Ice And Fire.\nDragones y otras criaturas mitológicas en Minecraft.",
   "Third-person dragon camera: hold %s and scroll up to zoom in or down to zoom out": "Cámara de dragón en tercera persona: mantén %s y desplázate hacia arriba para acercar o hacia abajo para alejar",
   "This is a landing text.": "Este es un texto de bienvenida.",
+  "This is the core of forge, all items put in here": "Este es el núcleo de la forja, todos los objetos se colocan aquí",
   "This item require Farmer's Delight to craft": "Este objeto requiere Farmer's Delight para fabricarse",
   "Tide Guardian Effects": "Efectos del guardián de las mareas",
   "Tide Guardian Protection": "Protección del guardián de las mareas",
   "Tide Guardian Toughness": "Dureza del guardián de las mareas",
+  "Track the nearest living dragon in 200 blocks": "Rastrea al dragón vivo más cercano en 200 bloques",
+  "Track the nearest wild living dragon in 300 blocks": "Rastrea al dragón salvaje vivo más cercano en 300 bloques",
   "Troll Armor Projectile Reduction": "Reducción de proyectiles de armadura de trol",
   "Troll Protection": "Protección de trol",
   "Troll Toughness": "Dureza de trol",
@@ -92,6 +97,8 @@
   "Wander Max Altitude": "Altitud máxima de deambulación",
   "Wander Max Distance": "Distancia máxima de deambulación",
   "Wander Min Altitude": "Altitud mínima de deambulación",
-  "Wander Min Distance": "Distancia mínima de deambulación"
+  "Wander Min Distance": "Distancia mínima de deambulación",
+  "You can open the forge by clicking blocks at the center of each face": "Puedes abrir la forja haciendo clic en los bloques en el centro de cada cara",
+  "You need the correct type of dragons to power the forge": "Necesitas el tipo correcto de dragones para alimentar la forja"
  }
 }

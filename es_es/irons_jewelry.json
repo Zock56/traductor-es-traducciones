@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "The %s pattern is locked, and requires finding an %s to learn.": "El patrón %s está bloqueado y necesita encontrar un %s para aprenderlo.",
+  "The %s pattern is unlocked by default, and can be immediately crafted at a %s": "El patrón %s está desbloqueado por defecto y se puede craftar inmediatamente en una %s",
+  "There is no additional information for finding this pattern": "No se proporciona información adicional para localizar este patrón",
+  "This part is used to determine the quality of the entire piece of jewelry": "Esta parte se usa para determinar la calidad de toda la pieza de joyería",
+  "This pattern can be found in Nether Fortresses and Bastions": "Este patrón se encuentra en Fortalezas de Nether y Fortalezas de Bastión.",
+  "This pattern can be found or traded for throughout the world.": "Este patrón se puede encontrar o intercambiar en todo el mundo.",
+  "This pattern can be traded for by Jewelers.": "Este patrón se puede intercambiar por un Hagglers Ring.",
+  "This pattern has an innate quality multiplier of x%s": "Este patrón tiene un multiplicador de calidad innato de x%s",
+  "Uses material's %s.": "Usgae el material %s.",
+  "When %s is used as the primary part in a jewelry item, the potency of all bonuses are scaled by %s": "Cuando %s se usa como parte principal en un objeto de joyería, la potencia de todas las bonificaciones se escala por %s",
+  "When a part gives the %s bonus, using %s grants the effect: %s.": "Al proporcionar una parte el %s bonificación, usar %s otorga el efecto: %s."
+ }
+}

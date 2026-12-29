@@ -8,6 +8,7 @@
   "Allows the player to configure the Biometric Identifier.": "Permite al jugador configurar el identificador biométrico.",
   "Allows the player to interact and open GUIs in blocks.": "Permite al jugador interactuar y abrir interfaces en los bloques.",
   "Allows the player to place and break blocks.": "Permite al jugador colocar y romper bloques.",
+  "Allows the player to sneak-walk through and bypass force fields.": "Permite al jugador cruzar agachado y sortear los campos de fuerza.",
   "Allows the player to use the remote control within defensive region.": "Permite al jugador usar el control remoto dentro de la región defensiva.",
   "Allows the player to walk through and bypass force fields.": "Permite al jugador atravesar y saltarse los campos de fuerza.",
   "Applies a custom model to force field blocks.": "Aplica un modelo personalizado a los bloques del campo de fuerza.",

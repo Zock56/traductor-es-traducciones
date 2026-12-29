@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Done.": "Hecho.",
+  "Insufficient energy.": "Energía insuficiente.",
+  "Internal tank is full.": "El tanque interno está lleno.",
+  "Not working due to redstone signal.": "No funciona debido a la señal de redstone.",
+  "Scanning at %d, %d, %d (range: %d of %d).": "Escaneando en %d, %d, %d (alcance: %d de %d)."
+ }
+}

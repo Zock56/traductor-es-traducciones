@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "'%s' is limited.": "'%s' está limitado.",
+  "Distance from ceiling to '%s'.": "Distancia de la parte superior a '%s'.",
+  "Need more '%s'.": "Necesita más '%s'.",
+  "Need set reactor's 'Injection Rate' to %s.": "Necesita establecer la 'Tasa de Inyección' a %s.",
+  "Production per flow: %s.": "Producción por flujo: %s.",
+  "Reactor will be damaged.": "El reactógeno se dañará.",
+  "Water will be losing.": "La agua se perderá.",
+  "When 'Burn Rate' is %s.": "Cuando 'Tasa de Combustión' es %s.",
+  "When 'Temp' >= %s.": "Cuando 'Temp' >= %s."
+ }
+}

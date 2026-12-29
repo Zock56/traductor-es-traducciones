@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Configuration for the Wireless Crafting Grid.": "Configuración de la Rejilla de fabricación inalámbrica.",
+  "Refined Storage - Quartz Arsenal Configuration": "Refined Storage - Configuración del Arsenal de cuarzo",
+  "The energy capacity of the Wireless Crafting Grid.": "La capacidad de energía de la Rejilla de fabricación inalámbrica.",
+  "The energy usage of autocrafting a resource with the Wireless Crafting Grid.": "El consumo de energía al autocraftear un recurso con la Rejilla de fabricación inalámbrica.",
+  "The energy usage of clearing the crafting matrix in the Wireless Crafting Grid.": "El consumo de energía al vaciar la matriz de crafteo en la Rejilla de fabricación inalámbrica.",
+  "The energy usage of crafting an item in the Wireless Crafting Grid.": "El consumo de energía al fabricar un objeto en la Rejilla de fabricación inalámbrica.",
+  "The energy usage of opening the Wireless Crafting Grid.": "El consumo de energía al abrir la Rejilla de fabricación inalámbrica.",
+  "The energy usage of transferring a recipe in the Wireless Crafting Grid.": "El consumo de energía al transferir una receta en la Rejilla de fabricación inalámbrica."
+ }
+}

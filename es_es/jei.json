@@ -166,6 +166,8 @@
   "Put bookmarked recipes first.": "Poner las recetas marcadas primero.",
   "Put cheated ingredients on your cursor, as if picked up from a slot.": "Coloca los ingredientes obtenidos mediante trucos en tu cursor, como si los hubieras recogido de una ranura.",
   "Put craftable recipes first.": "Poner las recetas crafteables primero.",
+  "RECTANGULAR keeps page navigation aligned to the bookmark grid while still allowing excluded grid slots to be cut out. MAXIMIZE_AVAILABLE_SPACE can resize and shift page navigation around excluded areas.": "RECTANGULAR mantiene la navegación de páginas alineada a la rejilla de marcadores de páginas mientras que todavía permite que las celdas de rejilla excluidas se puedan cortar. MAXIMIZE_AVAILABLE_SPACE puede resaltar y mover la navegación de páginas alrededor de las áreas excluidas.",
+  "RECTANGULAR keeps page navigation aligned to the ingredient grid while still allowing excluded grid slots to be cut out. MAXIMIZE_AVAILABLE_SPACE can resize and shift page navigation around excluded areas.": "RECTANGULAR mantiene la navegación de páginas alineada a la rejilla de ingredientes mientras que todavía permite que las celdas de rejilla excluidas se puedan cortar. MAXIMIZE_AVAILABLE_SPACE puede resaltar y mover la navegación de páginas alrededor de las áreas excluidas.",
   "Recipe Ingredient Summary": "Resumen de ingredientes de la receta",
   "Reduce the height of the ingredient and bookmark lists when fewer rows are needed to show all ingredients.": "Reducir la altura de las listas de ingredientes y marcadores cuando se necesiten menos filas para mostrar todos los ingredientes.",
   "Remove the bookmark for this recipe.": "Eliminar el marcador para esta receta.",
