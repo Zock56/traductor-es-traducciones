@@ -1,7 +1,16 @@
 {
  "revisadas": {},
  "ia": {
+  "%d children": "%d elementos",
+  "%s Configuration": "Configuración de %s",
+  "------- Sub Categories -------": "------- Subcategorías -------",
+  "1 child": "1 elemento",
+  "Default: %s": "Predeterminado: %s",
   "Disabled. Install %s to enable.": "Desactivado. Instala %s para activar.",
+  "Discard Changes": "Descartar cambios",
+  "Save Changes": "Guardar cambios",
+  "Set to Default": "Establecer como predeterminado",
+  "You're missing the necessary addon mod for this category": "Faltan los mods complementarios necesarios para esta categoría",
   "[Zeta]\n": "[Zeta]\n"
  }
 }

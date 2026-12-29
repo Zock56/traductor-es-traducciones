@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A Nixie Tube on the receiving side makes the channel's live signal easy to check.": "Un Tubo Nixie en el lado receptor facilita la verificación de la señal activa del canal.",
+  "An input frequency can feed Joystick movement straight into a channel.": "Una frecuencia de entrada puede enviar el movimiento del Joystick directamente a un canal.",
+  "Any controller channel can then operate the bound block directly.": "Cualquier canal del controlador puede entonces operar el bloque vinculado directamente.",
+  "Assign a Redstone Link frequency to broadcast one channel to its wireless receiver.": "Asigna una frecuencia de Enlace de Redstone para transmitir un canal a su receptor inalámbrico.",
+  "Clusters": "Clusters",
+  "Compute Modules can be stacked to form Compute Clusters.": "Los Módulos de Cálculo se pueden apilar para formar Clusters de Cálculo.",
+  "Compute modules can be placed on top of a ship control module to form a stack with a control computer on top.": "Los módulos de cómputo se pueden colocar encima de un módulo de control de nave para formar una pila con un controlador en la parte superior.",
+  "Controller Channels": "Canales del controlador",
+  "Input and output frequencies stay independent, preventing a signal from feeding back into itself.": "Las frecuencias de entrada y salida permanecen independientes, evitando que una señal se retroalimente a sí misma.",
+  "Insert a Contraption Network Linker to bind blocks without wireless frequencies.": "Inserta un Enlazador de Red para vincular bloques sin frecuencias inalámbricas.",
+  "Intro": "Introducción",
+  "Latch Mode uses one press to enable the channel and the next to disable it.": "El Modo de Bloqueo usa una pulsación para habilitar el canal y la siguiente para deshabilitarlo.",
+  "Ramp Mode raises the signal gradually while its key remains held.": "El Modo Rampa aumenta la señal gradualmente mientras la tecla se mantiene presionada.",
+  "Send a channel to a Servo Bearing frequency to steer it from the controller.": "Envía un canal a una frecuencia de Servomotor para dirigirlo desde el controlador.",
+  "Single Stack": "Apilamiento simple",
+  "Stacks can be up to 5 blocks tall, and can contain Ship Control Module, Compute Modules, and ACC Display Slabs.": "Las pilas pueden tener hasta 5 bloques de altura y pueden contener Módulo de control de nave, Módulos de cómputo y Placas de visualización de ACC.",
+  "Step Mode changes the signal by a fixed amount on every key press for precise adjustments.": "El Modo Paso cambia la señal por una cantidad fija en cada pulsación de tecla para ajustes precisos.",
+  "The Compute Module adds more capability to the Advanced Control Computer": "El Módulo de Cálculo agrega más capacidades al Controlador avanzado de artefactos animados",
+  "The Sable Contraption Controller provides 13 key-bound channels with wireless redstone output.": "El Controlador de Contraption Sable proporciona 13 canales vinculados a teclas con salida de redstone inalámbrica.",
+  "The bearing follows the Joystick signal and turns the mounted Thruster with it.": "El servomotor sigue la señal del Joystick y gira el Impulsor montado con él.",
+  "To use it, you place the advanced control computer on top of it then insert hardware upgrades into the slots.": "Para usarlo, coloca el controlador avanzado de artefactos animados encima y luego inserta mejoras de hardware en las ranuras.",
+  "Use a redstone-controlled block with the Linker to add that block as a target.": "Usa un bloque controlado por redstone con el Enlazador para agregar ese bloque como un objetivo.",
+  "Use the controller to bind keys for Pitch, Roll, Yaw, Throttle, and the other channels.": "Usa el controlador para vincular teclas para Pitch, Roll, Yaw, Aceleración y los otros canales.",
+  "You can link multiple Control Computers to a single Cluster to share resources using a Contraption Network Linker.": "Puedes conectar múltiples Controladores a un solo Cluster para compartir recursos utilizando un Enlazador de Red Contraption."
+ }
+}

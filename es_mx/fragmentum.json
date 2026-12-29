@@ -3,6 +3,13 @@
  "ia": {
   "%s\n\n§6⚠ This option requires a world reload or /reload command to apply!": "%s\n\n§6⚠ ¡Esta opción requiere una recarga del mundo o el comando /reload para aplicarse!",
   "%s\n\n§6⚠ This option requires a world reload to apply!": "%s\n\n§6⚠ ¡Esta opción requiere una recarga del mundo para aplicarse!",
-  "Global configurations": "Configuraciones globales"
+  "%s Block(s)": "%s Bloque(s)",
+  "%s Chunk(s)": "%s Chunk(s)",
+  "%s Minute(s)": "%s Minuto(s)",
+  "%s Second(s)": "%s Segundo(s)",
+  "Global configurations": "Configuraciones globales",
+  "I": "I",
+  "V": "V",
+  "X": "X"
  }
 }

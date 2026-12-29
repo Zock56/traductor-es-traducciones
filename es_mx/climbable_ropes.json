@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced": "Avanzado",
+  "Allow Block Mantle": "Permitir agarre a bloques",
+  "Allow Plunger Climbing": "Permitir escalar con émbolos",
+  "Allow Plunger Zipline": "Permitir tirolesa con émbolos",
+  "Allow Vertical Rope Climbing": "Permitir escalar cuerdas verticalmente",
+  "Animation": "Animación",
+  "Animation Speed Multiplier": "Multiplicador de velocidad de animación",
+  "Bottom Dismount Offset": "Desplazamiento al desmontar (parte inferior)",
+  "Bottom Grounded Dismount Ticks": "Ticks para desmontar al tocar el suelo (parte inferior)",
+  "Climb Speed": "Velocidad de escalada",
+  "Climbable Ropes": "Cuerdas escalables",
+  "Climbing": "Escalada",
+  "Descend Speed": "Velocidad de descenso",
+  "Enable Climb Animation": "Activar animación de escalada",
+  "Features": "Características",
+  "Jump-Off Velocity": "Velocidad al saltar",
+  "Lock Rope Camera": "Bloquear cámara de la cuerda",
+  "Max Climb Angle From Vertical": "Ángulo máximo de escalada desde la vertical",
+  "Max Leash Distance": "Distancia máxima de la correa",
+  "Rope Hover Radius": "Radio de acercamiento a la cuerda",
+  "Slide Acceleration": "Aceleración al deslizarse",
+  "Slide Deceleration": "Desaceleración al deslizarse",
+  "Slide Speed": "Velocidad de deslizamiento",
+  "Sliding": "Deslizándose",
+  "Snap Pull": "Tirón al engancharse",
+  "Snap Velocity Cap": "Límite de velocidad al engancharse"
+ }
+}

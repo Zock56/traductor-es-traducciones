@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cull Block Faces Behind Leaves": "Ocultar caras de bloques detrás de las hojas",
+  "Distance from the camera to the center of a leaf block, including height. Leaves at or within this distance keep the selected mode; farther leaves use Fast rendering. Only applies when Distance-based Leaf Culling is enabled. Default: 64 blocks. Camera movement is sampled in one-block increments.": "Distancia desde la cámara hasta el centro de un bloque de hoja, incluyendo la altura. Las hojas que estén a esta distancia o dentro de ella mantienen el modo seleccionado; las hojas más lejanas utilizan la renderización rápida. Solo se aplica cuando la Ocultación de Hojas basada en la distancia está habilitada. Valor predeterminado: 64 bloques. El movimiento de la cámara se muestrea en incrementos de un bloque.",
+  "Distance-based Leaf Culling": "Ocultación de hojas basada en la distancia",
+  "Hollow": "Hollow",
+  "If enabled, leaves behind other leaves will be culled to improve performance. Hollow will aggressively cull faces, and Solid mode will enable fast solid block rendering of leaves behind other leaves.": "Si está habilitado, las hojas detrás de otras hojas se ocultarán para mejorar el rendimiento. El modo Hollow ocultará agresivamente las caras, y el modo Sólido habilitará la renderización rápida de hojas sólidas detrás de otras hojas.",
+  "In Solid mode, skip some faces hidden by leaves already classified as opaque. This can reduce geometry in dense foliage. Disabled by default.": "En el modo Sólido, omite algunas caras ocultas por hojas que ya se clasificaron como opacas. Esto puede reducir la geometría en follajes densos. Desactivado por defecto.",
+  "Leaf Culling": "Ocultación de hojas",
+  "Leaf Culling Distance (blocks)": "Distancia de ocultación de hojas (bloques)",
+  "Leaf Culling Mode": "Modo de ocultación de hojas",
+  "None": "Ninguno",
+  "Render leaves beyond the configured distance as opaque Fast leaves, including when Leaf Culling Mode is None. Nearby leaves keep the selected mode. Disabled by default. Movement updates only affected terrain sections.": "Renderiza las hojas más allá de la distancia configurada como hojas sólidas rápidas, incluyendo cuando el Modo de Ocultación de Hojas es Ninguno. Las hojas cercanas mantienen el modo seleccionado. Desactivado por defecto. Las actualizaciones de movimiento solo afectan las secciones del terreno.",
+  "Solid": "Sólido",
+  "Solid Aggressive": "Sólido (Avanzado)"
+ }
+}

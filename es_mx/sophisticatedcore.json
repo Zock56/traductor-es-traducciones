@@ -1,10 +1,24 @@
 {
  "revisadas": {},
  "ia": {
+  "%s / %s xp levels %s": "%s / %s niveles de experiencia %s",
+  "%s xp levels %s": "%s niveles de experiencia %s",
   "Disabled Mod Items": "Ítems de mods desactivados",
+  "Ender Linker": "Ender Linker",
+  "Linked": "Enlazado Secundario",
+  "Linked Storage Endpoint: %s": "Punto de Enlace de Almacenamiento: %s",
+  "Linked Storage Group: %s": "Grupo de Almacenamiento Enlazado: %s",
+  "Linked to: %s": "Enlazado a: %s",
+  "Linked when crafted": "Enlazado al crearlo",
   "List item registry IDs to disable in recipes and hide from creative tabs. Unlisted items stay enabled.\nExample: sophisticatedbackpacks:smelting_upgrade": "Lista los IDs de registro de ítems para desactivar en recetas y ocultar de las pestañas de creativo. Los ítems no listados se mantienen activados.\nEjemplo: sophisticatedbackpacks:smelting_upgrade",
+  "Main Linked": "Principal enlazado",
   "Right-click a compatible storage or craft with one": "Haz clic derecho en un almacenamiento compatible o craftea con uno",
   "Right-click or craft with an unlinked compatible storage to add it": "Haz clic derecho o craftea con un almacenamiento compatible no vinculado para agregarlo",
+  "Sophisticated Core": "Mods Sophisticated",
+  "Sophisticated Mods": "Mods Sophisticated",
+  "Storage cannot be linked": "No se puede enlazar este almacenamiento",
+  "Storage has contents": "El almacenamiento contiene elementos",
+  "Storage is already linked": "El almacenamiento ya está enlazado",
   "Storage is incompatible with this linked storage group": "El almacenamiento es incompatible con este grupo de almacenamiento vinculado"
  }
 }

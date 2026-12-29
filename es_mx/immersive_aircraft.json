@@ -1,7 +1,17 @@
 {
  "revisadas": {},
  "ia": {
+  "Advanced Engine": "Motor avanzado",
   "Allow mobs to automatically board aircraft by default.": "Permitir que las criaturas suban automáticamente a las aeronaves de forma predeterminada.",
+  "Basic Engine": "Motor básico",
+  "Brass Propeller": "Hélice de latón",
+  "Copper Seaplane": "Hidroavión de cobre",
+  "Iron Boiler": "Caldera de hierro",
+  "Large Propeller": "Hélice grande",
+  "Large Sail": "Vela grande",
+  "Lava Engine": "Motor de lava",
+  "Reinforced Hull": "Casco reforzado",
+  "Water Engine": "Motor de agua",
   "下界发动机": "Motor del Nether",
   "加固管道": "Tuberías reforzadas",
   "升级槽": "Ranura de mejora",

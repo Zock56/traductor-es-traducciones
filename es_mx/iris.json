@@ -5,6 +5,7 @@
   "Iris encountered an issue trying to load the shader; please report this to Iris developers. ": "Iris encontró un problema al intentar cargar el shader; por favor, informa de esto a los desarrolladores de Iris.",
   "Oculus encountered an issue trying to load the shader; please report this to Oculus developers. ": "Oculus encontró un problema al intentar cargar el shader; por favor repórtalo a los desarrolladores de Oculus. ",
   "Shader Packs...": "Paquetes de shaders...",
+  "Shader debugging has been enabled; OpenGL debugging is unsupported on NeoForge.": "La depuración de shaders está habilitada; la depuración de OpenGL no es compatible en NeoForge.",
   "The color space to transform the screen to. Works on top of shader packs. Use SRGB if unsure.": "El espacio de color al que transformar la pantalla. Funciona sobre los paquetes de shaders. Usa SRGB si no estás seguro.",
   "The shader requested a specific feature (SSBO) that is not supported by your GPU, it may not work correctly.": "El shader solicitó una característica específica (SSBO) que no es compatible con tu GPU, puede que no funcione correctamente.",
   "The shaderpack failed to load! Please report the error to the shader developer. ": "¡El paquete de shaders no se cargó! Por favor reporta el error al desarrollador del shader. ",

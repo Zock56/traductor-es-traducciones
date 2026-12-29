@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Deeper Oceans Config": "Configuración de océanos profundos",
+  "Depth Multiplier": "Multiplicador de profundidad",
+  "Disable Deep Ocean Trial Chambers": "Desactivar cámaras de prueba del océano profundo",
+  "Disables Trial Chamber spawning in Deep Ocean biomes.": "Desactiva la aparición de Cámaras de Prueba en los biomas del Océano Profundo.",
+  "How much deeper the oceans should be relative to vanilla.": "Cuánto más profundos deben ser los océanos en comparación con el juego original.",
+  "How much vanilla Ocean Monuments should be offset to compensate for deeper oceans.": "Cuánto deben desplazarse los Monumentos del Océano originales para compensar los océanos más profundos.",
+  "Monument Offset": "Desfase de monumentos"
+ }
+}

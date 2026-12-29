@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "%s: turned off by %s": "%s: desactivado por %s",
   "All %s": "Todo %s",
   "Changes apply after you reload the world (quit to title and re-enter, or run /reload), and only affect newly generated chunks.": "Los cambios se aplican después de recargar el mundo (sal al menú principal y vuelve a entrar, o usa /reload), y solo afectan a los chunks nuevos.",
   "Changes apply to new chunks once you quit to title and re-enter the world.": "Los cambios se aplicarán a los nuevos bloques una vez que salgas del juego y vuelvas a entrar al mundo.",

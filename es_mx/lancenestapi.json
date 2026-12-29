@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced Item Display": "Pantalla de ítem avanzada",
+  "Copy": "Copiar",
+  "Copy All": "Copiar todo",
+  "Copy All Transforms to Clipboard": "Copiar todas las transformaciones al portapapeles",
+  "Copy Vector to Clipboard": "Copiar vector al portapapeles",
+  "Copy to Clipboard": "Copiar al portapapeles",
+  "Current": "Actual",
+  "Paste": "Pegar",
+  "Paste All": "Pegar todo",
+  "Paste All Transforms from Clipboard": "Pegar todas las transformaciones desde el portapapeles",
+  "Paste Vector from Clipboard": "Pegar vector desde el portapapeles",
+  "Paste from Clipboard": "Pegar desde el portapapeles",
+  "Pivot Point": "Punto de origen",
+  "Position": "Posición",
+  "Reset": "Restablecer",
+  "Reset Vector to Default": "Restablecer vector a los valores predeterminados",
+  "Reset to Default": "Restablecer a los valores predeterminados",
+  "Rotation": "Rotación",
+  "Scale": "Escala",
+  "Switch Screens": "Cambiar de pantalla",
+  "Switch between Editor and Inventory": "Alterna entre el editor y el inventario"
+ }
+}

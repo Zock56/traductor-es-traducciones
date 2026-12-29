@@ -1,13 +1,18 @@
 {
  "revisadas": {},
  "ia": {
+  "%s %s Slot": "%s %s Ranura",
+  "%s %s Slots": "%s %s Ranuras",
+  "+%s %s Slot": "+%s %s Ranura",
   "+%s %s Slots": "+%s espacio de %s",
   "+%s%% %s Slots": "+%s%% espacios de %s",
   "-%s %s Slots": "-%s espacio de %s",
   "-%s%% %s Slots": "-%s%% espacios de %s",
+  "Curios Networking Failure": "Error de red de Curios",
   "Dropped items in all slots for %s": "Se soltaron los objetos de todos los espacios de %s",
   "Dropped items in slot %s for %s": "Se soltaron los objetos del espacio %s de %s",
   "Entity curios inventory": "Inventario de curiosidades de la entidad",
+  "Inactive Slot": "Ranura inactiva",
   "Page %d / %d": "Página %d / %d",
   "Replaced slot %s for %s with %s": "Se reemplazó el espacio %s de %s con %s",
   "Toggle Cosmetics": "Alternar cosméticos"

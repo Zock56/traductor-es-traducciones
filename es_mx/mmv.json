@@ -1,12 +1,27 @@
 {
  "revisadas": {},
  "ia": {
+  "Bog standard": "Estándar del pantano",
   "CurseForge": "CurseForge",
+  "Dark Forest Village Map": "Mapa de la aldea del bosque oscuro",
+  "Discover a Dark Forest Village": "Descubre una aldea del bosque oscuro",
+  "Discover a Jungle Village": "Descubre una aldea de la jungla",
+  "Discover a Swamp Village": "Descubre una aldea del pantano",
+  "Discover all three Missing Villages": "Descubre las tres Aldeas Perdidas",
+  "Discover one of Moog's Missing Villages": "Descubre una de las Aldeas Perdidas de Moog",
   "GitHub Releases": "Lanzamientos de GitHub",
+  "Jungle Village Map": "Mapa de la aldea de la jungla",
+  "Jungle bells": "Campanas de la jungla",
+  "Kept in the dark": "Oculta en la oscuridad",
   "Ko-fi": "Ko-fi",
   "MMV - Moog's Missing Villages": "MMV - Moog's Missing Villages",
+  "Missing no more": "Ya no están perdidas",
   "Modrinth": "Modrinth",
+  "Moog's Missing Villages": "Aldeas perdidas de Moog",
   "Moogs Missing Villages adds vanilla-styled villages for both the jungle and swamp biomes. It's designed to be as close to what we believe Mojang would have created, had they made these villages.": "Moog's Missing Villages añade aldeas al estilo vanilla tanto para el bioma de jungla como para el de pantano. Está diseñado para ser lo más fiel posible a lo que creemos que Mojang habría creado si hubiera hecho estas aldeas.",
+  "Open the chest in a Dark Forest Village's church": "Abre el cofre en la iglesia de una Aldea del Bosque Oscuro",
+  "Pew pew": "Pew pew",
+  "Swamp Village Map": "Mapa de la aldea del pantano",
   "This is a mod which adds in the missing jungle and swamp villages in a vanilla friendly way and style": "Este es un mod que añade las aldeas faltantes de jungla y pantano de una manera y estilo adaptados a vanilla"
  }
 }

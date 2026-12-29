@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "=== Cape Adjust Screen ===": "=== Pantalla de ajuste de capa ===",
+  "=== Cape Grid Labels ===": "=== Etiquetas de la cuadrícula de capas ===",
+  "=== Cape Import/Management Messages ===": "=== Mensajes de importación/gestión de capas ===",
+  "=== Cooldown Messages ===": "=== Mensajes de enfriamiento ===",
+  "=== Dialog Messages ===": "=== Mensajes de diálogo ===",
+  "=== Drop Zones ===": "=== Zonas de descarga ===",
+  "=== Favourites Fan ===": "=== Favoritos ===",
+  "=== File Picker ===": "=== Selector de archivos ===",
+  "=== Player Preview ===": "=== Vista previa del jugador ===",
+  "=== Player skins (admins) ===": "=== Pieles de jugador (administradores) ===",
+  "=== Players Without Quick Skin ===": "=== Jugadores sin piel rápida ===",
+  "=== Screen Titles ===": "=== Títulos de pantalla ===",
+  "=== Search & Filter ===": "=== Búsqueda y filtro ===",
+  "=== Settings Screen ===": "=== Pantalla de configuración ===",
+  "=== Skin Import/Management Errors ===": "=== Errores de importación/gestión de piel ===",
+  "=== Sort Modes ===": "=== Modos de ordenamiento ===",
+  "=== Upload API Errors ===": "=== Errores de la API de carga ===",
+  "=== Upload Messages ===": "=== Mensajes de carga ===",
+  "=== Upload Size Limit ===": "=== Límite de tamaño de carga ==="
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Close the storage before upgrading its tier": "Cierra el almacenamiento antes de mejorar su nivel",
+  "Memorized: %s": "Memorizado: %s",
+  "Only Main linked storage can have its tier upgraded": "Solo el almacenamiento principal vinculado puede tener su nivel actualizado",
+  "Unpack the storage before upgrading its tier": "Desempaqueta el almacenamiento antes de mejorar su nivel",
+  "Use Generic Wood Storage Mod IDs as Allow List": "Utilizar los ID de mods de almacenamiento de madera genérico como lista de permitidos",
+  "You cannot upgrade storage you cannot open": "No puedes mejorar el nivel de almacenamiento que no puedes abrir"
+ }
+}

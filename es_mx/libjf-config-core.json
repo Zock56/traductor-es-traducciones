@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically reload configs when they are changed": "Recarga automáticamente los archivos de configuración cuando se modifican",
+  "Could not render entry: %s": "No se pudo renderizar la entrada: %s",
+  "Default": "Predeterminado",
+  "Edit": "Editar",
+  "LibJF Config": "Configuración de LibJF",
+  "No mod for rendering config UIs was discovered. Install LibJF to add one.": "No se encontró ningún mod para renderizar las interfaces de configuración. Instala LibJF para agregar uno.",
+  "No screen": "Sin interfaz",
+  "Presets": "Preajustes",
+  "Reset": "Restablecer",
+  "See also: %s": "Ver también: %s",
+  "Watch for changes": "Monitorear cambios",
+  "§aTrue": "§aVerdadero",
+  "§cFalse": "§cFalso",
+  "§dNull": "§dNulo"
+ }
+}

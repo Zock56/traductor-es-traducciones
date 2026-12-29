@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Analytics off": "Analíticas desactivadas",
+  "Analytics will turn off. The service will delete all data received from you.": "Las analíticas se desactivarán. El servicio eliminará todos los datos recibidos de ti.",
+  "Anonymous, optional, and useful analytics for Yori3o mods.": "Analíticas anónimas, opcionales y útiles para los mods de Yori3o.",
+  "Basic": "Básico",
+  "Basic analytics enabled": "Analíticas básicas activadas",
+  "Basic analytics sends game, loader and yori3o mod versions, game language and time in worlds.": "Las analíticas básicas envían la versión del juego, del cargador y del mod de Yori3o, el idioma del juego y el tiempo en los mundos.",
+  "Cancel": "Cancelar",
+  "Check access to the config folder": "Verificar el acceso a la carpeta de configuración",
+  "Data deleted · Analytics off": "Datos eliminados · Analíticas desactivadas",
+  "Delete my data?": "¿Eliminar mis datos?",
+  "Delete my data…": "Eliminar mis datos…",
+  "Deletion pending · Analytics off": "Eliminación pendiente · Analíticas desactivadas",
+  "Done": "Hecho",
+  "Extended": "Avanzado",
+  "Extended analytics enabled": "Analíticas avanzadas activadas",
+  "Extended mode adds system region and gameplay data. The service deletes data after 30 days.": "El modo avanzado agrega datos de la región del sistema y de la jugabilidad. El servicio elimina los datos después de 30 días.",
+  "If offline, deletion will retry on the next launch. Do not delete the config folder.": "Si está desconectado, la eliminación se volverá a intentar en el próximo inicio. No elimine la carpeta de configuración.",
+  "Off": "Desactivado",
+  "Turn off and delete": "Desactivar y eliminar"
+ }
+}

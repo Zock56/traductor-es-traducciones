@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Add block id here to prevent it from culling. for example minecraft:bamboo": "Agrega el ID del bloque aquí para evitar que se pode. Por ejemplo: minecraft:bambú",
+  "Culls back and inner faces of the painting": "Poda las caras posterior e interior del cuadro",
+  "Dont Cull": "No podar",
+  "Item Frame Culling": "Poda de marcos",
+  "Leaves Culling": "Poda de hojas",
+  "Painting Culling": "Poda de cuadros"
+ }
+}

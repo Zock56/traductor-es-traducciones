@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Apple Juice": "Jugo de manzana",
+  "Apple Must": "Puré de manzana",
+  "Bordeaux": "Bordeaux",
+  "Cabernet Sauvignon": "Cabernet Sauvignon",
+  "Champaign": "Champán",
+  "Chardonnay": "Chardonnay",
+  "Cider": "Sidra",
+  "Grape Juice": "Jugo de uva",
+  "Merlot": "Merlot",
+  "Pinot Noir": "Pinot Noir",
+  "Red Grape Bush": "Arbusto de uva roja",
+  "Red Grape Bush (§aMature§r)": "Arbusto de uva roja (§aMaduro§r)",
+  "Red Grape Crate": "Caja de uvas rojas",
+  "Red Grape Pomace": "Bozal de uva roja",
+  "Red Grapes": "Uvas rojas",
+  "Riesling": "Riesling",
+  "Rosé": "Rosé",
+  "White Grape Bush": "Arbusto de uva blanca",
+  "White Grape Bush (§aMature§r)": "Arbusto de uva blanca (§aMaduro§r)",
+  "White Grape Crate": "Caja de uvas blancas",
+  "White Grape Pomace": "Pulpa de uva blanca",
+  "White Grapes": "Uvas blancas",
+  "Wine Cellar": "Bodega",
+  "Zinfandel": "Zinfandel"
+ }
+}

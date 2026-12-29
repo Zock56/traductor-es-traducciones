@@ -1,7 +1,11 @@
 {
  "revisadas": {},
  "ia": {
+  "An attempt at optimizing jigsaw generation": "Intento de optimización de la generación de estructuras complejas.",
   "Deduplicate shuffled template pool element list": "Deduplicar lista de elementos de grupos de plantillas mezcladas",
+  "License": "Licencia",
+  "Report a Bug": "Reportar un error",
+  "Structure Layout Optimizer": "Optimizador de diseño de estructuras",
   "Whether to use an alternative strategy to make structure layouts generate slightly even faster than the default optimization this mod has for template pool weights. This alternative strategy works by changing the list of pieces that structures collect from the template pool to not have duplicate entries.\nThis will not break the structure generation, but it will make the structure layout different than if this config was off (breaking vanilla seed parity). The cost of speed may be worth it in large modpacks where many structure mods are using very high weight values in their template pools.\n\nPros: Get a bit more performance from high weight Template Pool Structures.\nCons: Loses parity with vanilla seeds on the layout of the structure. (Structure layout is not broken, just different)": "Indica si se debe usar una estrategia alternativa para hacer que los diseños de las estructuras se generen un poco más rápido que la optimización predeterminada que este mod tiene para los pesos de los grupos de plantillas. Esta estrategia alternativa funciona cambiando la lista de piezas que las estructuras recopilan del grupo de plantillas para que no tengan entradas duplicadas.\nEsto no romperá la generación de estructuras, pero hará que el diseño de la estructura sea diferente a si esta configuración estuviera desactivada (perdiendo la paridad de semillas de vanilla). El costo de velocidad puede valer la pena en modpacks grandes donde muchos mods de estructuras usan valores de peso muy altos en sus grupos de plantillas.\n\nVentajas: Obtén un poco más de rendimiento en estructuras de grupos de plantillas con peso alto.\nContras: Se pierde la paridad con las semillas de vanilla en el diseño de la estructura. (El diseño de la estructura no se rompe, solo es diferente)"
  }
 }
