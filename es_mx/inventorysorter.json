@@ -3,6 +3,7 @@
  "ia": {
   " to automatically add to the Do Not Sort Inv list": " para agregar automáticamente a la lista de inventarios que no se ordenan",
   " to automatically add to the Hide Sort Buttons list": " para agregar automáticamente a la lista de inventarios que no se ordenan",
+  "/invsorter §ebladd§f | §eblrem§f | §eshow§f | §elist§f": "/invsorter §ebladd§f | §eblrem§f | §eshow§f | §elist§f",
   "Activation": "Activación",
   "Added to blacklist: ": "Agregado a la lista negra: ",
   "Added §e%s§f to container blacklist": "Se agregó §e%s§f a la lista negra de contenedores",
